@@ -1,0 +1,12 @@
+{
+  "selection_split": "dev",
+  "config": {
+    "name": "final",
+    "chunk_tokens": 384,
+    "top_k": 2,
+    "prompt_mode": "grounded",
+    "max_output_tokens": 128
+  },
+  "test_used_for_selection": false,
+  "rule": "maximum strict success proxy count; ties prefer shorter context; prompt tie prefers basic"
+}

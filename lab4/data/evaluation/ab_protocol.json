@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "A": "Unchanged Lab 3 selected RAG: 384 tokens, k=2, grounded; Qwen 1.5B",
+    "B": "Deterministic one-tool router, public snapshot directory, bounded Decimal calculator and guarded RAG fallback"
+  },
+  "case_count": 28,
+  "repetitions": 3,
+  "ordering": "Alternate A/B vs B/A by (round + case index) parity. Same warm E5/Qwen process for both variants.",
+  "selection": "No parameter selection on this dataset. Code and cases hashed before first generation.",
+  "grading": "Regex key facts or exact numeric result; not expert accuracy. Source presence, target document and route scored separately.",
+  "time": "Warm request latency including router, embedding, retrieval, prompt packing, generation and output checks; model startup reported separately.",
+  "limits": "AI-authored convenience sample, including known limitations; repeats are timing repetitions, not independent questions. No autonomous LLM agent tested."
+}

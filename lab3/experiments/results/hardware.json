@@ -1,0 +1,11 @@
+{
+  "cpu": {
+    "Name": "AMD Ryzen 5 5600 6-Core Processor              ",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "os": {
+    "Caption": "Майкрософт Windows 11 Pro",
+    "Version": "10.0.26300"
+  }
+}

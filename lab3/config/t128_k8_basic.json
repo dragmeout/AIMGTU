@@ -1,0 +1,7 @@
+{
+  "name": "t128_k8_basic",
+  "chunk_tokens": 128,
+  "top_k": 8,
+  "prompt_mode": "basic",
+  "max_output_tokens": 128
+}

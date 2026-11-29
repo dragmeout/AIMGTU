@@ -1,0 +1,26 @@
+{
+  "core_artifacts": {
+    "passed": true,
+    "real_generations": 152,
+    "distinct_questions": 36,
+    "indices": {
+      "128": 1470,
+      "256": 650,
+      "384": 428
+    },
+    "metrics_recomputed": true,
+    "benchmark_code_and_data_match": true
+  },
+  "unit_tests": 10,
+  "memory_caps_gib": [
+    8,
+    16
+  ],
+  "memory_caps_passed": true,
+  "memory_probe_blocks_allocation": true,
+  "physical_8gib_hardware_tested": false,
+  "primary_generations": 152,
+  "memory_generations": 32,
+  "new_document_generations": 35,
+  "coverage_target_documents_found": 34
+}

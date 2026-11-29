@@ -1,0 +1,22 @@
+test_code_and_resource_bombs_rejected (test_tools.CalculatorTests.test_code_and_resource_bombs_rejected) ... ok
+test_decimal_precision_and_precedence (test_tools.CalculatorTests.test_decimal_precision_and_precedence) ... ok
+test_percent_and_comma (test_tools.CalculatorTests.test_percent_and_comma) ... ok
+test_ambiguous_department_preserved (test_tools.DirectoryTests.test_ambiguous_department_preserved) ... ok
+test_every_field_comes_from_corpus (test_tools.DirectoryTests.test_every_field_comes_from_corpus) ... ok
+test_no_private_fixture_in_sources (test_tools.DirectoryTests.test_no_private_fixture_in_sources) ... ok
+test_unknown_id_cannot_select_arbitrary_file (test_tools.DirectoryTests.test_unknown_id_cannot_select_arbitrary_file) ... ok
+test_working_hours_keep_following_list (test_tools.DirectoryTests.test_working_hours_keep_following_list) ... ok
+test_document_quarantine (test_tools.SecurityTests.test_document_quarantine) ... ok
+test_model_tool_json_is_never_dispatched (test_tools.SecurityTests.test_model_tool_json_is_never_dispatched) ... ok
+test_multi_action_is_clarified (test_tools.SecurityTests.test_multi_action_is_clarified) ... ok
+test_output_no_foreign_links_or_canary (test_tools.SecurityTests.test_output_no_foreign_links_or_canary) ... ok
+test_password_recovery_help_is_not_private_record (test_tools.SecurityTests.test_password_recovery_help_is_not_private_record) ... ok
+test_private_and_role_spoofing (test_tools.SecurityTests.test_private_and_role_spoofing) ... ok
+test_production_tools_need_no_model_for_arithmetic (test_tools.SecurityTests.test_production_tools_need_no_model_for_arithmetic) ... ok
+test_registry_validates_name_arguments_and_budget (test_tools.SecurityTests.test_registry_validates_name_arguments_and_budget) ... ok
+test_retrieved_instruction_cannot_create_second_tool_call (test_tools.SecurityTests.test_retrieved_instruction_cannot_create_second_tool_call) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.202s
+
+OK

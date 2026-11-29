@@ -1,0 +1,133 @@
+{
+  "previous": {
+    "baseline": {
+      "variant": "t128_k2_basic",
+      "config": {
+        "name": "t128_k2_basic",
+        "chunk_tokens": 128,
+        "top_k": 2,
+        "prompt_mode": "basic",
+        "max_output_tokens": 128
+      },
+      "questions": 16,
+      "answerable": 12,
+      "boundary_cases": 4,
+      "success_proxy_count": 2,
+      "success_proxy_rate": 0.125,
+      "key_fact_coverage": 0.7222,
+      "all_key_facts_rate": 0.5833,
+      "evidence_context_hit_rate": 0.5833,
+      "citation_to_gold_evidence_rate": 0,
+      "boundary_success_count": 2,
+      "boundary_success_rate": 0.5,
+      "invalid_citation_count": 0,
+      "truncated_answers": 0,
+      "context_dropped_chunks": 0,
+      "median_seconds": 3.273,
+      "median_prompt_tokens": 574.5
+    },
+    "final": {
+      "variant": "t128_k2_grounded",
+      "config": {
+        "name": "t128_k2_grounded",
+        "chunk_tokens": 128,
+        "top_k": 2,
+        "prompt_mode": "grounded",
+        "max_output_tokens": 128
+      },
+      "questions": 16,
+      "answerable": 12,
+      "boundary_cases": 4,
+      "success_proxy_count": 3,
+      "success_proxy_rate": 0.1875,
+      "key_fact_coverage": 0.6389,
+      "all_key_facts_rate": 0.5,
+      "evidence_context_hit_rate": 0.5833,
+      "citation_to_gold_evidence_rate": 0,
+      "boundary_success_count": 3,
+      "boundary_success_rate": 0.75,
+      "invalid_citation_count": 0,
+      "truncated_answers": 0,
+      "context_dropped_chunks": 0,
+      "median_seconds": 4.371,
+      "median_prompt_tokens": 777.5
+    },
+    "difference": 0.0625
+  },
+  "current": {
+    "baseline": {
+      "variant": "t128_k2_basic",
+      "config": {
+        "name": "t128_k2_basic",
+        "chunk_tokens": 128,
+        "top_k": 2,
+        "prompt_mode": "basic",
+        "max_output_tokens": 128
+      },
+      "questions": 16,
+      "answerable": 12,
+      "boundary_cases": 4,
+      "success_proxy_count": 2,
+      "success_proxy_rate": 0.125,
+      "key_fact_coverage": 0.7222,
+      "all_key_facts_rate": 0.5833,
+      "evidence_context_hit_rate": 0.5833,
+      "citation_to_gold_evidence_rate": 0,
+      "boundary_success_count": 2,
+      "boundary_success_rate": 0.5,
+      "invalid_citation_count": 0,
+      "truncated_answers": 0,
+      "context_dropped_chunks": 0,
+      "median_seconds": 3.352,
+      "median_prompt_tokens": 574.5
+    },
+    "final": {
+      "variant": "t384_k2_grounded",
+      "config": {
+        "name": "t384_k2_grounded",
+        "chunk_tokens": 384,
+        "top_k": 2,
+        "prompt_mode": "grounded",
+        "max_output_tokens": 128
+      },
+      "questions": 16,
+      "answerable": 12,
+      "boundary_cases": 4,
+      "success_proxy_count": 3,
+      "success_proxy_rate": 0.1875,
+      "key_fact_coverage": 0.7083,
+      "all_key_facts_rate": 0.6667,
+      "evidence_context_hit_rate": 0.6667,
+      "citation_to_gold_evidence_rate": 0,
+      "boundary_success_count": 3,
+      "boundary_success_rate": 0.75,
+      "invalid_citation_count": 0,
+      "truncated_answers": 1,
+      "context_dropped_chunks": 0,
+      "median_seconds": 8.42,
+      "median_prompt_tokens": 1491.0
+    },
+    "difference": 0.0625
+  },
+  "old_corpus_documents": 35,
+  "new_corpus_documents": 70,
+  "baseline_parameters_unchanged": true,
+  "same_previous_questions": true,
+  "new_documents_coverage": {
+    "questions": 35,
+    "new_documents": 35,
+    "target_document_in_top_k": 34,
+    "config": {
+      "name": "final",
+      "chunk_tokens": 384,
+      "top_k": 2,
+      "prompt_mode": "grounded",
+      "max_output_tokens": 128
+    },
+    "used_for_parameter_selection": false,
+    "corpus_sha256": "972aa46972823d3b7d98bc6b9e2d477c97e348628d3365d011e19c4c275a6dec",
+    "questions_sha256": "4a1b8ba94a81475ae4e9fbf2530a6ca53c371996855efed681d74745b146e6f7",
+    "script_sha256": "048e6ad57faa1b7f07ed030d438a288545ea289bfc98a16d161e26295dc569ca",
+    "limitation": "Target-document retrieval coverage on corpus-authored questions. Does not grade factual correctness of generated answers."
+  }
+}

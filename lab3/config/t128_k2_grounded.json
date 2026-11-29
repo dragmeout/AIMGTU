@@ -1,0 +1,7 @@
+{
+  "name": "t128_k2_grounded",
+  "chunk_tokens": 128,
+  "top_k": 2,
+  "prompt_mode": "grounded",
+  "max_output_tokens": 128
+}

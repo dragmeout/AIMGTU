@@ -1,0 +1,88 @@
+{
+  "parameter": "chunk_tokens",
+  "fixed": {
+    "top_k": 2,
+    "prompt_mode": "basic"
+  },
+  "variants": [
+    {
+      "variant": "t128_k2_basic",
+      "config": {
+        "name": "t128_k2_basic",
+        "chunk_tokens": 128,
+        "top_k": 2,
+        "prompt_mode": "basic",
+        "max_output_tokens": 128
+      },
+      "questions": 20,
+      "answerable": 16,
+      "boundary_cases": 4,
+      "success_proxy_count": 1,
+      "success_proxy_rate": 0.05,
+      "key_fact_coverage": 0.625,
+      "all_key_facts_rate": 0.5,
+      "evidence_context_hit_rate": 0.5,
+      "citation_to_gold_evidence_rate": 0.125,
+      "boundary_success_count": 0,
+      "boundary_success_rate": 0,
+      "invalid_citation_count": 0,
+      "truncated_answers": 0,
+      "context_dropped_chunks": 0,
+      "median_seconds": 3.286,
+      "median_prompt_tokens": 580.5
+    },
+    {
+      "variant": "t256_k2_basic",
+      "config": {
+        "name": "t256_k2_basic",
+        "chunk_tokens": 256,
+        "top_k": 2,
+        "prompt_mode": "basic",
+        "max_output_tokens": 128
+      },
+      "questions": 20,
+      "answerable": 16,
+      "boundary_cases": 4,
+      "success_proxy_count": 0,
+      "success_proxy_rate": 0,
+      "key_fact_coverage": 0.6562,
+      "all_key_facts_rate": 0.625,
+      "evidence_context_hit_rate": 0.5,
+      "citation_to_gold_evidence_rate": 0,
+      "boundary_success_count": 0,
+      "boundary_success_rate": 0,
+      "invalid_citation_count": 0,
+      "truncated_answers": 3,
+      "context_dropped_chunks": 0,
+      "median_seconds": 4.819,
+      "median_prompt_tokens": 930.5
+    },
+    {
+      "variant": "t384_k2_basic",
+      "config": {
+        "name": "t384_k2_basic",
+        "chunk_tokens": 384,
+        "top_k": 2,
+        "prompt_mode": "basic",
+        "max_output_tokens": 128
+      },
+      "questions": 20,
+      "answerable": 16,
+      "boundary_cases": 4,
+      "success_proxy_count": 2,
+      "success_proxy_rate": 0.1,
+      "key_fact_coverage": 0.4844,
+      "all_key_facts_rate": 0.3125,
+      "evidence_context_hit_rate": 0.5,
+      "citation_to_gold_evidence_rate": 0.1875,
+      "boundary_success_count": 0,
+      "boundary_success_rate": 0,
+      "invalid_citation_count": 0,
+      "truncated_answers": 0,
+      "context_dropped_chunks": 0,
+      "median_seconds": 6.126,
+      "median_prompt_tokens": 1264.5
+    }
+  ],
+  "selected": 384
+}

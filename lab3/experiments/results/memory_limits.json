@@ -1,0 +1,127 @@
+{
+  "enforcement_probe": {
+    "exit_code": 23,
+    "limit_bytes": 67108864,
+    "limit_gib": 0.0625,
+    "peak_job_commit_bytes": 9687040,
+    "peak_job_commit_gib": 0.009,
+    "peak_tree_rss_bytes": 0,
+    "peak_tree_rss_gib": 0.0,
+    "checked_processes": 0,
+    "processes_outside_job": [],
+    "elapsed_seconds": 0.113,
+    "allocation_blocked": true
+  },
+  "results": [
+    {
+      "exit_code": 0,
+      "limit_bytes": 8589934592,
+      "limit_gib": 8.0,
+      "peak_job_commit_bytes": 4745646080,
+      "peak_job_commit_gib": 4.42,
+      "peak_tree_rss_bytes": 3743449088,
+      "peak_tree_rss_gib": 3.486,
+      "checked_processes": 5,
+      "processes_outside_job": [],
+      "elapsed_seconds": 256.796,
+      "status": "passed",
+      "workload": {
+        "questions": 16,
+        "answerable": 12,
+        "boundary_cases": 4,
+        "success_proxy_count": 3,
+        "success_proxy_rate": 0.1875,
+        "key_fact_coverage": 0.7083,
+        "all_key_facts_rate": 0.6667,
+        "evidence_context_hit_rate": 0.6667,
+        "citation_to_gold_evidence_rate": 0,
+        "boundary_success_count": 3,
+        "boundary_success_rate": 0.75,
+        "invalid_citation_count": 0,
+        "truncated_answers": 1,
+        "context_dropped_chunks": 0,
+        "median_seconds": 7.169,
+        "median_prompt_tokens": 1491.0
+      },
+      "index_stages": [
+        {
+          "stage": "index_128",
+          "seconds": 31.530909000000975,
+          "chunks": 1470
+        },
+        {
+          "stage": "index_256",
+          "seconds": 44.35295419999966,
+          "chunks": 650
+        },
+        {
+          "stage": "index_384",
+          "seconds": 49.012417700003425,
+          "chunks": 428
+        }
+      ],
+      "error": null
+    },
+    {
+      "exit_code": 0,
+      "limit_bytes": 17179869184,
+      "limit_gib": 16.0,
+      "peak_job_commit_bytes": 4747587584,
+      "peak_job_commit_gib": 4.422,
+      "peak_tree_rss_bytes": 3744854016,
+      "peak_tree_rss_gib": 3.488,
+      "checked_processes": 5,
+      "processes_outside_job": [],
+      "elapsed_seconds": 238.984,
+      "status": "passed",
+      "workload": {
+        "questions": 16,
+        "answerable": 12,
+        "boundary_cases": 4,
+        "success_proxy_count": 3,
+        "success_proxy_rate": 0.1875,
+        "key_fact_coverage": 0.7083,
+        "all_key_facts_rate": 0.6667,
+        "evidence_context_hit_rate": 0.6667,
+        "citation_to_gold_evidence_rate": 0,
+        "boundary_success_count": 3,
+        "boundary_success_rate": 0.75,
+        "invalid_citation_count": 0,
+        "truncated_answers": 1,
+        "context_dropped_chunks": 0,
+        "median_seconds": 6.919,
+        "median_prompt_tokens": 1491.0
+      },
+      "index_stages": [
+        {
+          "stage": "index_128",
+          "seconds": 36.97240679999959,
+          "chunks": 1470
+        },
+        {
+          "stage": "index_256",
+          "seconds": 36.42102049999812,
+          "chunks": 650
+        },
+        {
+          "stage": "index_384",
+          "seconds": 41.72950270000001,
+          "chunks": 428
+        }
+      ],
+      "error": null
+    }
+  ],
+  "mechanism": "Windows JOB_OBJECT_LIMIT_JOB_MEMORY: job-wide committed memory; not physical RAM emulation",
+  "workload": "Build all three indices in an isolated temporary project, then final config on the same 16 test cases. No selection or retuning.",
+  "host_physical_ram_bytes": 34281238528,
+  "worker_script_sha256": "d1e392376f51574261998eecc2e80e45f82b5a37425d47f8b238516275493c38",
+  "corpus_sha256": "972aa46972823d3b7d98bc6b9e2d477c97e348628d3365d011e19c4c275a6dec",
+  "final_config": {
+    "name": "final",
+    "chunk_tokens": 384,
+    "top_k": 2,
+    "prompt_mode": "grounded",
+    "max_output_tokens": 128
+  }
+}

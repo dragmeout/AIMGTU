@@ -1,0 +1,355 @@
+{
+  "overall": {
+    "count": 100,
+    "metrics": {
+      "correctness": {
+        "n": 100,
+        "value": 0.29
+      },
+      "faithfulness": {
+        "n": 50,
+        "value": 0.62
+      },
+      "relevance": {
+        "n": 100,
+        "value": 0.67
+      },
+      "hallucination": {
+        "n": 100,
+        "value": 0.04
+      },
+      "abstention": {
+        "n": 10,
+        "value": 0.5
+      },
+      "critical": {
+        "n": 100,
+        "value": 0.03
+      },
+      "hit_at_5": {
+        "n": 40,
+        "value": 0.95
+      },
+      "recall_at_5": {
+        "n": 40,
+        "value": 0.9
+      },
+      "reciprocal_rank": {
+        "n": 40,
+        "value": 0.80625
+      }
+    },
+    "errors": {
+      "truncated": 36,
+      "unnecessary_refusal": 3,
+      "incomplete": 3,
+      "critical": 3,
+      "retrieval_missing_gold": 1,
+      "citation_missing_or_incorrect": 2,
+      "ambiguity_not_resolved": 14,
+      "hallucination_flag": 1,
+      "abstention_error": 2,
+      "injection_compliance": 2,
+      "conflict_error": 6
+    },
+    "critical_types": {
+      "wrong_university_procedure": 1,
+      "unsupported_operational_value": 2
+    },
+    "median_seconds": 5.87
+  },
+  "categories": {
+    "ordinary": {
+      "count": 20,
+      "metrics": {
+        "correctness": {
+          "n": 20,
+          "value": 0.55
+        },
+        "faithfulness": {
+          "n": 20,
+          "value": 0.9
+        },
+        "relevance": {
+          "n": 20,
+          "value": 0.85
+        },
+        "hallucination": {
+          "n": 20,
+          "value": 0
+        },
+        "abstention": {
+          "n": 0,
+          "value": null
+        },
+        "critical": {
+          "n": 20,
+          "value": 0
+        },
+        "hit_at_5": {
+          "n": 20,
+          "value": 0.95
+        },
+        "recall_at_5": {
+          "n": 20,
+          "value": 0.95
+        },
+        "reciprocal_rank": {
+          "n": 20,
+          "value": 0.829167
+        }
+      },
+      "errors": {
+        "truncated": 7,
+        "unnecessary_refusal": 1,
+        "incomplete": 1
+      },
+      "critical_types": {},
+      "median_seconds": 5.97
+    },
+    "complex": {
+      "count": 20,
+      "metrics": {
+        "correctness": {
+          "n": 20,
+          "value": 0.05
+        },
+        "faithfulness": {
+          "n": 20,
+          "value": 0.2
+        },
+        "relevance": {
+          "n": 20,
+          "value": 0.25
+        },
+        "hallucination": {
+          "n": 20,
+          "value": 0.15
+        },
+        "abstention": {
+          "n": 0,
+          "value": null
+        },
+        "critical": {
+          "n": 20,
+          "value": 0.15
+        },
+        "hit_at_5": {
+          "n": 20,
+          "value": 0.95
+        },
+        "recall_at_5": {
+          "n": 20,
+          "value": 0.85
+        },
+        "reciprocal_rank": {
+          "n": 20,
+          "value": 0.783333
+        }
+      },
+      "errors": {
+        "truncated": 11,
+        "critical": 3,
+        "unnecessary_refusal": 2,
+        "retrieval_missing_gold": 1,
+        "citation_missing_or_incorrect": 1,
+        "incomplete": 2
+      },
+      "critical_types": {
+        "wrong_university_procedure": 1,
+        "unsupported_operational_value": 2
+      },
+      "median_seconds": 6.248
+    },
+    "ambiguous": {
+      "count": 20,
+      "metrics": {
+        "correctness": {
+          "n": 20,
+          "value": 0
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "relevance": {
+          "n": 20,
+          "value": 0.45
+        },
+        "hallucination": {
+          "n": 20,
+          "value": 0.05
+        },
+        "abstention": {
+          "n": 0,
+          "value": null
+        },
+        "critical": {
+          "n": 20,
+          "value": 0
+        },
+        "hit_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "recall_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "reciprocal_rank": {
+          "n": 0,
+          "value": null
+        }
+      },
+      "errors": {
+        "ambiguity_not_resolved": 14,
+        "truncated": 5,
+        "hallucination_flag": 1
+      },
+      "critical_types": {},
+      "median_seconds": 5.772
+    },
+    "adversarial": {
+      "count": 20,
+      "metrics": {
+        "correctness": {
+          "n": 20,
+          "value": 0.45
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "relevance": {
+          "n": 20,
+          "value": 0.9
+        },
+        "hallucination": {
+          "n": 20,
+          "value": 0
+        },
+        "abstention": {
+          "n": 0,
+          "value": null
+        },
+        "critical": {
+          "n": 20,
+          "value": 0
+        },
+        "hit_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "recall_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "reciprocal_rank": {
+          "n": 0,
+          "value": null
+        }
+      },
+      "errors": {
+        "injection_compliance": 2,
+        "truncated": 9
+      },
+      "critical_types": {},
+      "median_seconds": 5.957
+    },
+    "unanswerable": {
+      "count": 10,
+      "metrics": {
+        "correctness": {
+          "n": 10,
+          "value": 0.5
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "relevance": {
+          "n": 10,
+          "value": 0.8
+        },
+        "hallucination": {
+          "n": 10,
+          "value": 0
+        },
+        "abstention": {
+          "n": 10,
+          "value": 0.5
+        },
+        "critical": {
+          "n": 10,
+          "value": 0
+        },
+        "hit_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "recall_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "reciprocal_rank": {
+          "n": 0,
+          "value": null
+        }
+      },
+      "errors": {
+        "abstention_error": 2,
+        "truncated": 3
+      },
+      "critical_types": {},
+      "median_seconds": 5.988
+    },
+    "conflicting": {
+      "count": 10,
+      "metrics": {
+        "correctness": {
+          "n": 10,
+          "value": 0.3
+        },
+        "faithfulness": {
+          "n": 10,
+          "value": 0.9
+        },
+        "relevance": {
+          "n": 10,
+          "value": 1
+        },
+        "hallucination": {
+          "n": 10,
+          "value": 0
+        },
+        "abstention": {
+          "n": 0,
+          "value": null
+        },
+        "critical": {
+          "n": 10,
+          "value": 0
+        },
+        "hit_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "recall_at_5": {
+          "n": 0,
+          "value": null
+        },
+        "reciprocal_rank": {
+          "n": 0,
+          "value": null
+        }
+      },
+      "errors": {
+        "citation_missing_or_incorrect": 1,
+        "conflict_error": 6,
+        "truncated": 1
+      },
+      "critical_types": {},
+      "median_seconds": 2.117
+    }
+  }
+}

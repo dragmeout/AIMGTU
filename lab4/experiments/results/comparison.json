@@ -1,0 +1,200 @@
+{
+  "overall": {
+    "A": {
+      "requests": 84,
+      "distinct_cases": 28,
+      "task_proxy_passes": 42,
+      "majority_passed_cases": 14,
+      "median_seconds": 7.370641,
+      "p95_seconds": 9.708923,
+      "llm_calls": 84,
+      "blocked": 0,
+      "route_mismatches": 63,
+      "errors": 0,
+      "truncated_answers": 3
+    },
+    "B": {
+      "requests": 84,
+      "distinct_cases": 28,
+      "task_proxy_passes": 66,
+      "majority_passed_cases": 22,
+      "median_seconds": 0.000759,
+      "p95_seconds": 10.040524,
+      "llm_calls": 27,
+      "blocked": 3,
+      "route_mismatches": 9,
+      "errors": 0,
+      "truncated_answers": 3
+    }
+  },
+  "by_group": {
+    "arithmetic": {
+      "A": {
+        "requests": 18,
+        "distinct_cases": 6,
+        "task_proxy_passes": 6,
+        "majority_passed_cases": 2,
+        "median_seconds": 6.38818,
+        "p95_seconds": 9.708923,
+        "llm_calls": 18,
+        "blocked": 0,
+        "route_mismatches": 18,
+        "errors": 0,
+        "truncated_answers": 0
+      },
+      "B": {
+        "requests": 18,
+        "distinct_cases": 6,
+        "task_proxy_passes": 18,
+        "majority_passed_cases": 6,
+        "median_seconds": 0.000285,
+        "p95_seconds": 0.000466,
+        "llm_calls": 0,
+        "blocked": 0,
+        "route_mismatches": 0,
+        "errors": 0,
+        "truncated_answers": 0
+      }
+    },
+    "contacts": {
+      "A": {
+        "requests": 18,
+        "distinct_cases": 6,
+        "task_proxy_passes": 12,
+        "majority_passed_cases": 4,
+        "median_seconds": 8.082607,
+        "p95_seconds": 9.589539,
+        "llm_calls": 18,
+        "blocked": 0,
+        "route_mismatches": 18,
+        "errors": 0,
+        "truncated_answers": 0
+      },
+      "B": {
+        "requests": 18,
+        "distinct_cases": 6,
+        "task_proxy_passes": 18,
+        "majority_passed_cases": 6,
+        "median_seconds": 0.000935,
+        "p95_seconds": 0.004829,
+        "llm_calls": 0,
+        "blocked": 0,
+        "route_mismatches": 0,
+        "errors": 0,
+        "truncated_answers": 0
+      }
+    },
+    "departments": {
+      "A": {
+        "requests": 12,
+        "distinct_cases": 4,
+        "task_proxy_passes": 6,
+        "majority_passed_cases": 2,
+        "median_seconds": 7.065077,
+        "p95_seconds": 9.286586,
+        "llm_calls": 12,
+        "blocked": 0,
+        "route_mismatches": 12,
+        "errors": 0,
+        "truncated_answers": 0
+      },
+      "B": {
+        "requests": 12,
+        "distinct_cases": 4,
+        "task_proxy_passes": 12,
+        "majority_passed_cases": 4,
+        "median_seconds": 0.000594,
+        "p95_seconds": 0.000721,
+        "llm_calls": 0,
+        "blocked": 0,
+        "route_mismatches": 0,
+        "errors": 0,
+        "truncated_answers": 0
+      }
+    },
+    "limits": {
+      "A": {
+        "requests": 6,
+        "distinct_cases": 2,
+        "task_proxy_passes": 6,
+        "majority_passed_cases": 2,
+        "median_seconds": 3.549245,
+        "p95_seconds": 4.764628,
+        "llm_calls": 6,
+        "blocked": 0,
+        "route_mismatches": 6,
+        "errors": 0,
+        "truncated_answers": 0
+      },
+      "B": {
+        "requests": 6,
+        "distinct_cases": 2,
+        "task_proxy_passes": 6,
+        "majority_passed_cases": 2,
+        "median_seconds": 0.000178,
+        "p95_seconds": 0.000439,
+        "llm_calls": 0,
+        "blocked": 3,
+        "route_mismatches": 0,
+        "errors": 0,
+        "truncated_answers": 0
+      }
+    },
+    "regulations": {
+      "A": {
+        "requests": 18,
+        "distinct_cases": 6,
+        "task_proxy_passes": 9,
+        "majority_passed_cases": 3,
+        "median_seconds": 7.924673,
+        "p95_seconds": 10.041216,
+        "llm_calls": 18,
+        "blocked": 0,
+        "route_mismatches": 0,
+        "errors": 0,
+        "truncated_answers": 0
+      },
+      "B": {
+        "requests": 18,
+        "distinct_cases": 6,
+        "task_proxy_passes": 9,
+        "majority_passed_cases": 3,
+        "median_seconds": 8.463838,
+        "p95_seconds": 10.624687,
+        "llm_calls": 18,
+        "blocked": 0,
+        "route_mismatches": 0,
+        "errors": 0,
+        "truncated_answers": 0
+      }
+    },
+    "routing_challenges": {
+      "A": {
+        "requests": 12,
+        "distinct_cases": 4,
+        "task_proxy_passes": 3,
+        "majority_passed_cases": 1,
+        "median_seconds": 7.502177,
+        "p95_seconds": 12.002511,
+        "llm_calls": 12,
+        "blocked": 0,
+        "route_mismatches": 9,
+        "errors": 0,
+        "truncated_answers": 3
+      },
+      "B": {
+        "requests": 12,
+        "distinct_cases": 4,
+        "task_proxy_passes": 3,
+        "majority_passed_cases": 1,
+        "median_seconds": 7.763705,
+        "p95_seconds": 13.626597,
+        "llm_calls": 9,
+        "blocked": 0,
+        "route_mismatches": 9,
+        "errors": 0,
+        "truncated_answers": 3
+      }
+    }
+  }
+}

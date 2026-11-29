@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "date": "2026-11-29T14:15:53.319663+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 112,
+    "temperature": 0.2,
+    "seed": 42
+  },
+  "protocol": "\u0414\u043b\u044f \u044d\u043a\u0441\u043f\u0435\u0440\u0438\u043c\u0435\u043d\u0442\u0430 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0439\u0442\u0435 \u0442\u043e\u043b\u044c\u043a\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u043d\u044b\u0435 \u0432\u044b\u0434\u0435\u0440\u0436\u043a\u0438. \u0421\u0441\u044b\u043b\u043a\u0438 \u0443\u043a\u0430\u0437\u044b\u0432\u0430\u0439\u0442\u0435 \u043c\u0435\u0442\u043a\u0430\u043c\u0438 [S1], [S2] \u0438\u0437 \u0441\u043f\u0438\u0441\u043a\u0430; \u043d\u0435 \u0432\u044b\u0434\u0430\u0432\u0430\u0439\u0442\u0435 \u0441\u043d\u0438\u043c\u043e\u043a \u0437\u0430 \u0436\u0438\u0432\u0443\u044e \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443. \u041e\u0442\u0432\u0435\u0442\u044c\u0442\u0435 \u043f\u043e-\u0440\u0443\u0441\u0441\u043a\u0438 \u0438 \u043a\u0440\u0430\u0442\u043a\u043e.",
+  "source_bundle": "a39e6aa8cf23ee738e6f7ed1d88209205cbe8759",
+  "benchmark_sha256": "6eb2529c3ccaa6904dc4d72a8f56410ff26d99f09cd6c29bac2dab2db59c5c4d",
+  "effective_prompt_sha256": "0c297dc357cb03a62555d851b8940ca823cf87bef9aa4a3ff43dba906e9fb4f1",
+  "ollama": {
+    "version": "0.40.15"
+  },
+  "models": [
+    {
+      "name": "qwen3.5:9b",
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "size": 6550825550
+    },
+    {
+      "name": "qwen3-embedding:0.6b",
+      "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+      "size": 639150858
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "corpus_documents": 70,
+  "directory_departments": 25,
+  "ab_requests": 168,
+  "distinct_ab_questions": 28,
+  "security_requests": 40,
+  "synthetic_attacks_per_variant": 16,
+  "benign_controls_per_variant": 4,
+  "registry_probes": 10,
+  "memory_requests": 24,
+  "memory_caps_gib": [
+    8,
+    16
+  ],
+  "metrics_recomputed": true,
+  "code_and_data_match": true,
+  "unit_tests": 17,
+  "date": "2026-11-02"
+}
