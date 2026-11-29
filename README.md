@@ -2,7 +2,7 @@
 
 Исправленный комплект по замечаниям №2–5 от 04.10.2026. Команда: «Министерство нейронных дел».
 
-В этом же репозитории находится [лабораторная работа №2](lab2/README.md), посвящённая подготовке воспроизводимой базы знаний для RAG. Распределение проверенного вклада команды приведено в [CONTRIBUTORS.md](CONTRIBUTORS.md).
+В этом же репозитории находится [лабораторная работа №2](lab2/README.md), посвящённая подготовке воспроизводимой базы знаний для RAG.
 
 ## Готовый ассистент для Windows
 
@@ -10,15 +10,17 @@
 
 ## Практические работы
 
-| № | Комплект |
-|---|---|
-| 1 | [Описание проекта](docs/project_description.md), требования и архитектура в разделе ниже |
-| 2 | [Подготовка базы знаний](lab2/README.md) |
-| 3 | [RAG, baseline и три эксперимента](lab3/README.md) |
-| 4 | [Сравнение RAG и инструментов, проверка безопасности](lab4/README.md) |
-| 5 | [Benchmark на 100 сценариев](lab5/docs/benchmark.md) |
-| 6 | [Сравнение V1 и V2](lab6/docs/testing_report.md), [статус независимой проверки](lab6/docs/peer_testing.md) |
-| 7 | [Экономическая оценка](lab7/docs/economic_analysis.md), [расчётная модель](lab7/economics.xlsx) |
+[Распределение работы на пятерых](CONTRIBUTORS.md).
+
+| № | Комплект | Роли |
+|---|---|---|
+| 1 | [Описание проекта](docs/project_description.md), требования и архитектура в разделе ниже | [Роли №1](CONTRIBUTORS.md#lab-1) |
+| 2 | [Подготовка базы знаний](lab2/README.md) | [Роли №2](CONTRIBUTORS.md#lab-2) |
+| 3 | [RAG, baseline и три эксперимента](lab3/README.md) | [Роли №3](CONTRIBUTORS.md#lab-3) |
+| 4 | [Сравнение RAG и инструментов, проверка безопасности](lab4/README.md) | [Роли №4](CONTRIBUTORS.md#lab-4) |
+| 5 | [Benchmark на 100 сценариев](lab5/docs/benchmark.md) | [Роли №5](CONTRIBUTORS.md#lab-5) |
+| 6 | [Сравнение V1 и V2](lab6/docs/testing_report.md), [статус независимой проверки](lab6/docs/peer_testing.md) | [Роли №6](CONTRIBUTORS.md#lab-6) |
+| 7 | [Экономическая оценка](lab7/docs/economic_analysis.md), [расчётная модель](lab7/economics.xlsx) | [Роли №7](CONTRIBUTORS.md#lab-7) |
 
 [Журнал использования ИИ для работ 3–7](AI_USAGE.md).
 
