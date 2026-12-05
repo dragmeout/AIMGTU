@@ -1,0 +1,16 @@
+{
+  "description": "Строгий режим ответов: только база знаний и официальные сайты МГТУ. Описание параметров — docs/GROUNDING.md.",
+  "strict_grounding": true,
+  "kb_top_k": 5,
+  "kb_min_score": 0.55,
+  "kb_min_score_with_keywords": 0.42,
+  "kb_min_keyword_overlap": 0.5,
+  "web_fallback": true,
+  "web_max_pages": 3,
+  "web_top_passages": 4,
+  "web_min_score": 0.45,
+  "allowed_hosts": ["magtu.ru", "www.magtu.ru", "career.magtu.ru", "lib.magtu.ru", "timetable.magtu.ru"],
+  "refuse_without_llm": true,
+  "refusal_text": "В базе знаний ассистента и на официальных сайтах МГТУ им. Г. И. Носова не нашлось сведений для ответа на этот вопрос. Я не отвечаю без подтверждённого источника, чтобы не ввести вас в заблуждение. Попробуйте переформулировать вопрос или уточнить его на официальном сайте: https://www.magtu.ru/",
+  "chat_temperature": 0.1
+}

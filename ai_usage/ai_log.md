@@ -24,7 +24,7 @@
 ## Разделение моделей
 
 - Документация текущей редакции: OpenAI `gpt-6.1-sol` (6.1), Codex.
-- Embeddings проектируемого ассистента: `intfloat/multilingual-e5-small`, точная ревизия в `config/model_manifest.json`.
-- Генерация проектируемого ассистента: `Qwen2.5-1.5B-Instruct` (семейство 2.5), GGUF Q4_K_M, точная ревизия и файл в `config/model_manifest.json`.
+- Embeddings проектируемого ассистента: `intfloat/multilingual-e5-small`, точная ревизия в [манифесте исходной редакции](https://github.com/dragmeout/AIMGTU/blob/7b14ecdda539e90c06e26b153076d4070236c508/config/model_manifest.json).
+- Генерация проектируемого ассистента: `Qwen2.5-1.5B-Instruct` (семейство 2.5), GGUF Q4_K_M, точная ревизия и файл в [манифесте исходной редакции](https://github.com/dragmeout/AIMGTU/blob/7b14ecdda539e90c06e26b153076d4070236c508/config/model_manifest.json).
 
 Использование Codex для подготовки работы не создаёт зависимости локального прототипа от OpenAI API или платной подписки.

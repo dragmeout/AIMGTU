@@ -1,0 +1,14 @@
+[
+  {
+    "name": "python-3.13.17-amd64.zip",
+    "url": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.zip",
+    "sha256": "b26ca4b4ee51e157836049934d2b8eabd55939be296f3130254251b6df96ec2f",
+    "role": "python-windows-64"
+  },
+  {
+    "name": "python-3.13.17-arm64.zip",
+    "url": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.zip",
+    "sha256": "43b2c7f1c74bdbe4523e93ff9107d5a4506fb89c9440407323ba39e437ae459f",
+    "role": "python-windows-arm64"
+  }
+]

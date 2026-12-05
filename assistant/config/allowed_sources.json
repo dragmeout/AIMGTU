@@ -1,0 +1,796 @@
+{
+ "description": "Белый список официальных ресурсов МГТУ им. Г. И. Носова. Веб-инструменты ассистента читают только эти хосты; каталог ссылок используется для поиска по названиям страниц.",
+ "allowed_hosts": [
+  "career.magtu.ru",
+  "lib.magtu.ru",
+  "timetable.magtu.ru",
+  "www.magtu.ru"
+ ],
+ "links": [
+  {
+   "title": "Персональные страницы преподавателей МГТУ (ФИО, кафедры, должности)",
+   "url": "https://www.magtu.ru/staff/personalnye-stranitsy-prepodavatelej.html",
+   "section": "Преподаватели"
+  },
+  {
+   "title": "Поиск по сайту МГТУ",
+   "url": "https://www.magtu.ru/servisy-sajta/poisk-po-sajtu.html",
+   "section": "Страницы, заданные в настройках онлайн-поиска"
+  },
+  {
+   "title": "Руководство университета",
+   "url": "https://www.magtu.ru/sveden/managers.html",
+   "section": "Страницы, заданные в настройках онлайн-поиска"
+  },
+  {
+   "title": "Стипендии и меры поддержки",
+   "url": "https://www.magtu.ru/sveden/grants.html",
+   "section": "Страницы, заданные в настройках онлайн-поиска"
+  },
+  {
+   "title": "Официальные документы",
+   "url": "https://www.magtu.ru/sveden/document.html",
+   "section": "Страницы, заданные в настройках онлайн-поиска"
+  },
+  {
+   "title": "Расписание занятий",
+   "url": "https://timetable.magtu.ru/",
+   "section": "Страницы, заданные в настройках онлайн-поиска"
+  },
+  {
+   "title": "Порядок предоставления академического отпуска",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18935-poryadok-predostavleniya-akademicheskogo-otpuska-2026.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Пропускной и внутриобъектовый режим",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18630-smk-pvd-3-2-51-26-propusknoj-i-vnutriob-ektovyj-rezhim-versiya-3.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Правила внутреннего распорядка в общежитиях студенческого городка университета",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Порядок организации и проведения промежуточной аттестации обучающихся в университете",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Положение о центре единого окна",
+   "url": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh/send/329-polozheniya-o-strukturnykh-podrazdeleniyakh/15175-smk-psp-3-1-20-23-tsentr-edinogo-okna.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-О-СМГТУ-02-23 «Порядок назначения и выплаты повышенной государственной академической стипендии»",
+   "url": "https://www.magtu.ru/sveden/grants/normativnye-pravovye-akty-reglamentiruyushchie-stipendialnoe-obespechenie/send/126-stipendial-noe-obespechenie/12356-smk-o-smgtu-02-23-poryadok-naznacheniya-i-vyplaty-povyshennoj-gosudarstvennoj-akademicheskoj-stipendii.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Стипендиальное обеспечение и другие формы материальной поддержки обучающихся",
+   "url": "https://www.magtu.ru/sveden/grants/normativnye-pravovye-akty-reglamentiruyushchie-stipendialnoe-obespechenie/send/126-stipendial-noe-obespechenie/18603-smk-o-smgtu-2-2-5-26-stipendialnoe-obespechenie-i-drugie-formy-materialnoj-podderzhki-obuchayushchikhsya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Правила внутреннего распорядка обучающихся",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11531-pravila-vnutrennego-rasporyadka-obuchayushchikhsya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Порядок и основания перевода, отчисления и восстановления обучающихся",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18896-smk-o-pvd-3-2-6-26-versiya-7-poryadok-perevoda-otchisleniya-i-vosstanovleniya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Режим занятий обучающихся",
+   "url": "https://www.magtu.ru/doc/document/%D1%81%D0%BC%D0%BA_%D0%BE_%D1%80%D0%B5_3_4_3_23_%D1%80%D0%B5%D0%B6%D0%B8%D0%BC_%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9_%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Учащимся с ограниченными возможностями здоровья",
+   "url": "https://www.magtu.ru/student-ovz.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Расписание звонков: высшее образование",
+   "url": "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Кампусная карта",
+   "url": "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/kampusnaya-karta.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Студенческий городок: подразделение",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/studencheskij-gorodok.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Центр карьеры и взаимодействия с партнерами",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Инструкция студенту при получении диплома и приложения к диплому",
+   "url": "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Документы об образовании и справки об обучении",
+   "url": "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Учебно-методическое управление",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Государственная итоговая аттестация",
+   "url": "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/gosudarstvennaya-itogovaya-attestatsiya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Отдел по работе с выпускниками",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Повышенная государственная академическая стипендия",
+   "url": "https://www.magtu.ru/sveden/grants/povyshennaya-gosudarstvennaya-akademicheskaya-stipendiya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт металлургии, машиностроения и материалообработки",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-metallurgii-mashinostroeniya-i-materialoobrabotki.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт энергетики и автоматизированных систем",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-energetiki-i-avtomatizirovannykh-sistem.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт строительства, архитектуры и искусства",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-stroitelstva-arkhitektury-i-iskusstva.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт экономики и управления",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-ekonomiki-i-upravleniya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт гуманитарного образования",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-gumanitarnogo-obrazovaniya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт естествознания и стандартизации",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-estestvoznaniya-i-standartizatsii.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Факультет физической культуры и спортивного мастерства",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/fakultet-fizicheskoj-kultury-i-sportivnogo-masterstva.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Институт горного дела и транспорта",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/institut-gornogo-dela-i-transporta.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Международная деятельность",
+   "url": "https://www.magtu.ru/mezhdunarodnaya-deyatelnost.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Информация о видах материальной поддержки",
+   "url": "https://www.magtu.ru/sveden/grants/svedeniya-o-vidakh-stipendij/informatsiya-o-vidakh-materialnoj-podderzhki.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Комната матери и ребенка",
+   "url": "https://www.magtu.ru/student/komnata-materi-i-rebenka.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Получение оригиналов документов об образовании",
+   "url": "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Платные образовательные услуги",
+   "url": "https://www.magtu.ru/sveden/paid_edu.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Финансово-экономический отдел (сектор платных услуг)",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Генератор квитанций",
+   "url": "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Подробнее о видах стипендии",
+   "url": "https://www.magtu.ru/sveden/grants/svedeniya-o-vidakh-stipendij/podrobnee-o-vidakh-stipendii.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Центр открытого и заочного обучения",
+   "url": "https://www.magtu.ru/sveden/struct/instituty-fakultety-kafedry/tsentr-otkrytogo-i-zaochnogo-obucheniya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Отдел по мобилизационной работе",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-mobilizatsionnoj-rabote.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Отдел по социальным вопросам",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Учебно-оздоровительный центр «Юность»",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/uchebno-ozdorovitelnyj-tsentr-yunost.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Физкультурно-оздоровительный комплекс с бассейном «Университетский»",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/fok.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Центр студенческих инициатив «Пирамида»",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/tsentr-studencheskikh-initsiativ-piramida.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Объединенный совет обучающихся",
+   "url": "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Электронная информационно-образовательная среда: студенту",
+   "url": "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Профсоюз студентов и аспирантов",
+   "url": "https://www.magtu.ru/campus/profsojuzy/pervichnaya-profsoyuznaya-organizatsiya-studentov-i-aspirantov-mgtu-im-g-i-nosova.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Управление по развитию студенческого спорта",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/69-svedeniya-ob-obrazovatelnoj-organizatsii/struktura-i-organy-upravleniya-obrazovatelnoj-organizatsiej/informatsiya-o-strukturnykh-podrazdeleniyakh/upravleniya/17691-upravlenie-po-razvitiyu-studencheskogo-sporta.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Управление международного сотрудничества",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-mezhdunarodnogo-sotrudnichestva.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Бухгалтерия",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/bukhgalteriya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Отдел делопроизводства",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/otdel-deloproizvodstva.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Управление информационных технологий и АСУ",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-informatsionnykh-tekhnologij-i-asu.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Центр цифровых образовательных технологий и инклюзивного образования",
+   "url": "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/uchebnye-sluzhby/tsentr-tsifrovykh-obrazovatelnykh-tekhnologij-i-inklyuzivnogo-obrazovaniya.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Заявление на получение справки ФНС",
+   "url": "https://www.magtu.ru/sveden/paid_edu/zayavlenie-na-poluchenie-spravki-fns.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Часто задаваемые вопросы",
+   "url": "https://www.magtu.ru/faq.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Управление молодежной политики",
+   "url": "https://www.magtu.ru/vneuchebnaya-deyatelnost/otdel-po-molodezhnoj-politike.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение об УС",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/uchen_sovet_2025.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение о Конференции",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/uchen_sovet_2025_1.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/popechit_sovet.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/filial_1.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Институт",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/institutyi_fakultetyi_kafedryi/institut.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/shneyder_elektrik.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Общеинститутская учебная лаборатория по обработке материалов",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/laboratoriya_obrabot_material.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Лаборатория коррекционной педагогики",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/laboratoriya_korrektsionnoy_pedagogiki.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Фонолаборатория",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/fonolaboratoriya.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Центр открытого и заочного обучения",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/institutyi_fakultetyi_kafedryi/tsentr_otkrytogo_i_zaochnogo_obucheniya.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/komnaty_materi.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/institutyi_fakultetyi_kafedryi/idpo_gorizont.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Департамент комплексной безопасности",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/complex_bezopastnost.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Проектная школа",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/proektnaya_shcola.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Отдел внутреннего финансового контроля и экономической безопасности",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/otdel_vnutrennego_finansovogo_kontrolya.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Учебно-методическое управление",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/umu.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Управление международного сотрудничества",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravlenie_mejdunarodnogo_sotrudnichestva.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Управление стратегического планирования",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravlenie_strategicheskogo_planirovaniya.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Отдел диссертационных советов",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/diss_sovet_new.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/izdatel_center.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/innovac_tehnol.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Наименование структурного подразделения",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/nanostal.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/institut_filol.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/prombezopastnost.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Научно-исследовательский институт комплексного освоения георесурсов",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/institut_georesurs.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/speleokamera.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Научно-исследовательский центр «Микротопография»",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/microtopografiya.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Проектн ый офис",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/proectn_ofic.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Группа экономического, функционального сопровождения и консалтинга",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/economic_soprovogenie.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Инжиниринговый центр",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/inginiring_center.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Учебно-исследовательская лаборатория анализа материалов в потоке «TekTerra»",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/terra.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/extend.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Научно-исследовательская лаборатория перспективных электроприводов робототехнических и индустриальных комплексов “AEDrives”",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/lab_AEDrives.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Положение: Бухгалтерия",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/buhgalteriya.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/otdel_deloproizvodstva.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/slujba_mater_obecpech.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Отдел управления имущественным комплексом",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/ouik.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Управление информационной политики",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravlenie_informatsionnoy_politiki.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Управление молодёжной политики",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravlenie_molodejnoy_politiki.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/otdel_po_sotsialnyim_voprosam.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/unost.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/otdel_kapitalnogo_stroitelstva.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Положение: Хозяйственный отдел",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/hozyaystvennyiy_otdel.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/uchebno-nauc-center.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/slujba_ohranyi_truda.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Положение: Управление информационных технологий и автоматизированных систем управления",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravl_inform_tehnol.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение: Управление коммуникаций и маркетинга",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravl_communicac.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "положение о подразделении",
+   "url": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/tsentr_tsotiio.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Правила внутреннего распорядка в общежитиях",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/17134-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Коллективный договор",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/12692-kollektivnyj-dogovor-2021-2024.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Положение о ВСОКО",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Правила приема на обучение по образовательным программам высшего образования - программам бакалавриата, специалитета, магистратуры на 2023-2024 учебный год",
+   "url": "https://www.magtu.ru/doc/priem/%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%90_%D0%9F%D0%A0%D0%98%D0%95%D0%9C%D0%90_2023_%D0%91%D0%A1_%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F_2_%D0%BE%D1%82_7_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Правила приема граждан на обучение по основной образовательной программе среднего общего образования на 2024-2025 учебный год",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/15695-pravila-priema-grazhdan-na-obuchenie-po-osnovnoj-obrazovatelnoj-programme-srednego-obshchego-obrazovaniya-na-2024-2025-uchebnyj-god.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Правила приема граждан на обучение по основной образовательной программе среднего общего образования на 2023-2024 учебный год",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/14165-pravila-priema-grazhdan-na-obuchenie-po-osnovnoj-obrazovatelnoj-programme-srednego-obshchego-obrazovaniya-na-2023-2024-uchebnyj-god.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — Режим занятий обучающихся Проектной школы",
+   "url": "https://www.magtu.ru/doc/document/%D1%81%D0%BC%D0%BA_%D0%BE_%D1%80%D0%B5_01_20_%D1%80%D0%B5%D0%B6%D0%B8%D0%BC_%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9_%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D0%B9_%D1%88%D0%BA%D0%BE%D0%BB%D1%8B.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "official-cd91ec2f9a0f",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18936-poryadok-predostavleniya-akademicheskogo-otpuska-sig.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Положение о текущем контроле успеваемости обучающихся в проектной школе",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/13087-polozhenie-o-tekushchem-kontrole-uspevaemosti-obuchayushchikhsya-v-proektnoj-shkole.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Порядок оформления возникновения, приостановления и прекращения отношений между образовательной организацией и обучающимися и (или) родителями",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11529-poryadok-oformleniya-vozniknoveniya-priostanovleniya-i-prekrashcheniya-otnoshenij-mezhdu-obrazovatelnoj-organizatsiej-i-obuchayushchimisya-i-ili-roditelyami.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Шаблон — СМК-К-О-ПВД-3/2-23-23 Организация и осуществление образовательной деятельности по образовательным программам среднего профессионального образования",
+   "url": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/14482-smk-k-o-pvd-3-2-23-23.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-УК-33-17 Положение о финансовой структуре университета",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/13220-smk-uk-33-17-polozhenie-o-finansovoj-strukture-universiteta.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-О-ПВД-145-22 Организация и осуществление образовательной деятельности по образовательным программам высшего образования – программам бакалавриата, программам специалитета, программам магистратуры",
+   "url": "https://www.magtu.ru/attachments/article/8010/%D0%A1%D0%9C%D0%9A-%D0%9E-%D0%9F%D0%92%D0%94-145-22.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-О-ПВД-146-22 Организация и осуществление образовательной деятельности по образовательным программам высшего образования – программам подготовки кадров в аспирантуре",
+   "url": "https://www.magtu.ru/attachments/article/8010/%D0%A1%D0%9C%D0%9A-%D0%9E-%D0%9F%D0%92%D0%94-146-22.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-О-РЕ-30-21 Порядок классификации информационной продукции",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11668-re-30-21-poryadok-klassifikatsii-informatsionnoj-produktsii.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-УК-08-18 Кодекс корпоративной этики работников и обучающихся университета",
+   "url": "https://www.magtu.ru/attachments/article/8010/%D0%A1%D0%9C%D0%9A-%D0%A3%D0%9A-08-18%20%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA%D1%81%20%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9%20%D1%8D%D1%82%D0%B8%D0%BA%D0%B8%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B0.pdf",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-О-РЕ-74-20 Порядок и условия присутствия детей на мероприятиях",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11669-re-74-20-poryadok-i-usloviya-prisutstviya-detej-na-meropriyatiyakh.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "СМК-О-РЕ-75-20 Порядок проведения процедур по защите детей",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11670-re-75-20-poryadok-provedeniya-protsedur-po-zashchite-detej.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Образец заявления на возврат",
+   "url": "https://www.magtu.ru/component/jdownloads/send/270-7-platnye-obrazovatelnye-uslugi/14643-obrazets-zayavleniya-na-vozvrat.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Договор об оказании платных образовательных услуг физ.лицо",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/11420-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-fiz-litso.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Договор об оказании платных образовательных услуг физ.лицо (родитель)",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/11421-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-fiz-litso-roditel.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Договор об оказании платных образовательных услуг (юр.лицо)",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/11422-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-yur-litso.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Договор об оказании платных дополнительных образовательных услуг ДПО (физ.лицо)",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/14647-dogovor-ob-okazanii-platnykh-dopolnitelnykh-obrazovatelnykh-uslug-dpo-fiz-litso.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Договор об оказании платных дополнительных образовательных услуг ДПО (физ.лицо+родитель)",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/14648-dogovor-ob-okazanii-platnykh-dopolnitelnykh-obrazovatelnykh-uslug-dpo-fiz-litso-roditel.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Договор об оказании платных дополнительных образовательных услуг ДПО (физ.лицо+юр.лицо)",
+   "url": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/14649-dogovor-ob-okazanii-platnykh-dopolnitelnykh-obrazovatelnykh-uslug-dpo-fiz-litso-yur-litso.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Основные сведения - ФГБОУ ВО «Магнитогорский государственный технический университет им. Г.И. Носова»",
+   "url": "https://www.magtu.ru/sveden/common.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Структура и органы управления образовательной организацией - ФГБОУ ВО «Магнитогорский государственный технический университет им. Г.И. Носова»",
+   "url": "https://www.magtu.ru/sveden/struct.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Информационно-образовательная среда - ФГБОУ ВО «Магнитогорский государственный технический университет им. Г.И. Носова»",
+   "url": "https://www.magtu.ru/sveden/objects/purposeeios.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Бакалавриат, специалитет, магистратура - ФГБОУ ВО «Магнитогорский государственный технический университет им. Г.И. Носова»",
+   "url": "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Положения о структурных подразделениях - ФГБОУ ВО «Магнитогорский государственный технический университет им. Г.И. Носова»",
+   "url": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Нормативные правовые акты, регламентирующие стипендиальное обеспечение - ФГБОУ ВО «Магнитогорский государственный технический университет им. Г.И. Носова»",
+   "url": "https://www.magtu.ru/sveden/grants/normativnye-pravovye-akty-reglamentiruyushchie-stipendialnoe-obespechenie.html",
+   "section": "Официальный сайт МГТУ имени Г. И. Носова"
+  },
+  {
+   "title": "Порядок организации практической подготовки при реализации практик по образовательным программам высшего образования",
+   "url": "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "О нас",
+   "url": "https://career.magtu.ru/o-nas/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Идеальное резюме. Какое оно?",
+   "url": "https://career.magtu.ru/useful/idealnoe-rezyume-kakoe-ono/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Уверены ли вы в том, что ваше резюме не работает против вас?",
+   "url": "https://career.magtu.ru/useful/uvereny-li-vy-v-tom-chto-vashe-rezyume-ne-rabotaet-protiv-vas/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Идеальное собеседование. Записывай шаги",
+   "url": "https://career.magtu.ru/useful/idealnoe-sobesedovanie-zapisyvaj-shagi/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Консультация",
+   "url": "https://career.magtu.ru/studentu/konsultacziya/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Профориентация",
+   "url": "https://career.magtu.ru/studentu/proforientacziya/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Гайд / резюме",
+   "url": "https://career.magtu.ru/studentu/gajd-rezyume/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Практика",
+   "url": "https://career.magtu.ru/studentu/praktika/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Ресурсы для обучающихся",
+   "url": "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "reference-cd099db60403",
+   "url": "https://career.magtu.ru/",
+   "section": "Центр карьеры МГТУ"
+  },
+  {
+   "title": "Справочно-библиографическое обслуживание студентов",
+   "url": "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+   "section": "Библиотечно-информационный комплекс МГТУ"
+  },
+  {
+   "title": "Организационная структура БИК МГТУ",
+   "url": "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+   "section": "Библиотечно-информационный комплекс МГТУ"
+  },
+  {
+   "title": "Электронная библиотека",
+   "url": "https://lib.magtu.ru/elektronnaya-biblioteka",
+   "section": "Библиотечно-информационный комплекс МГТУ"
+  },
+  {
+   "title": "Библиотечный комплекс МГТУ им. Г.И. Носова - Новости",
+   "url": "https://lib.magtu.ru/",
+   "section": "Библиотечно-информационный комплекс МГТУ"
+  }
+ ]
+}

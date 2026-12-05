@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+/assistant/runtime/
+/assistant/data/state/
+/assistant/data/logs/
+/assistant/data/ollama/
+/assistant/data/cherry-home/
+/assistant/data/cherry-profile/
+/assistant/.cache/
+/assistant/backups/
+/assistant/reports/
+/assistant/data/projects/*/index.sqlite*
+/assistant/data/projects/*/documents/
+/assistant/data/projects/*/history/
+/assistant/data/projects/*/attachment-cache/
+/assistant/imports/mcp-local.json

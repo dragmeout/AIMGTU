@@ -1,0 +1,486 @@
+[
+  {
+    "stage": "discovery",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "stage": "discovery",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "stage": "discovery",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "stage": "discovery",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "stage": "discovery",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "stage": "discovery",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "stage": "discovery",
+    "error": "Ошибка соединения с сайтом. Повторите запрос позже."
+  },
+  {
+    "stage": "discovery",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "stage": "discovery",
+    "error": "Ошибка соединения с сайтом. Повторите запрос позже."
+  },
+  {
+    "stage": "discovery",
+    "error": "Ошибка соединения с сайтом. Повторите запрос позже."
+  },
+  {
+    "stage": "discovery",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh/send/329-polozheniya-o-strukturnykh-podrazdeleniyakh/15625-smk-o-psp-09-22-fakultet.html",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh/send/329-polozheniya-o-strukturnykh-podrazdeleniyakh/15626-smk-o-psp-09-22-fakultet-sig.html",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh/send/329-polozheniya-o-strukturnykh-podrazdeleniyakh/18573-smk-k-psp-3-1-15-25-mnogoprofilnyj-kolledzh-versiya-4.html",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh/send/329-polozheniya-o-strukturnykh-podrazdeleniyakh/13699-smk-psp-10-14-kafedra-vseobshchej-istorii.html",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/sveden/struct/polozheniya-o-strukturnykh-podrazdeleniyakh/send/329-polozheniya-o-strukturnykh-podrazdeleniyakh/18574-smk-k-psp-3-1-15-25-mnogoprofilnyj-kolledzh-versiya-4-sig.html",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/institutyi_fakultetyi_kafedryi/kafedra_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/otdel_kadrov_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/dovus_podgotov_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/slujba_ekspluatatsii_zdaniy_i_soorujeniy_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/piramida_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/student_gorod_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/slujba_avto_2026.pdf",
+    "error": "Не удалось подключиться к сайту."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/773-informirovanie-o-prieme-2026/18497-pravila-prijoma-bak-mag-spets-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/773-informirovanie-o-prieme-2026/18542-pravila-priema-na-obuchenie-po-dopolnitelnym-obshcheobrazovatelnym-programmam-realizuemym-tsdp-na-2026-2027-god.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/773-informirovanie-o-prieme-2026/18496-pravila-prijoma-bak-mag-spets.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/773-informirovanie-o-prieme-2026/18543-pravila-priema-na-obuchenie-po-dopolnitelnym-obshcheobrazovatelnym-programmam-realizuemym-tsdp-na-2026-2027-god-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/773-informirovanie-o-prieme-2026/18499-pravila-prijoma-asp-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/773-informirovanie-o-prieme-2026/18498-pravila-prijoma-asp.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/18340-pravila-priema-na-obuchenie-po-obrazovatelnym-programmam-srednego-professionalnogo-obrazovaniya-na-2025-2026-uchebnyj-god-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/18339-pravila-priema-na-obuchenie-po-obrazovatelnym-programmam-srednego-professionalnogo-obrazovaniya-na-2025-2026-uchebnyj-god.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17791-pravila-priema-na-obuchenie-po-dopolnitelnym-obshcheobrazovatelnym-programmam-realizuemym-tsentrom-dovuzovskoj-podgotovki-na-2025-2026-uchebnyj-god-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17790-pravila-priema-na-obuchenie-po-dopolnitelnym-obshcheobrazovatelnym-programmam-realizuemym-tsentrom-dovuzovskoj-podgotovki-na-2025-2026-uchebnyj-god.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17793-pravila-priema-grazhdan-v-institut-dopolnitelnogo-professionalnogo-obrazovaniya-i-kadrovogo-inzhiniringa-gorizont-na-2025-2026-uchebnyj-god.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17792-pravila-priema-grazhdan-v-institut-dopolnitelnogo-professionalnogo-obrazovaniya-i-kadrovogo-inzhiniringa-gorizont-na-2025-2026-uchebnyj-god-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17097-pravila-prijoma-b-s-m-2025.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17099-pravila-prijoma-b-s-m-2025-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17100-pravila-prijoma-v-aspiranturu-2025-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17098-pravila-prijoma-v-aspiranturu-2025.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18897-smk-o-pvd-3-2-6-26-versiya-7-poryadok-perevoda-otchisleniya-i-vosstanovleniya-pdf.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18899-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete-pdf.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/15229-smk-o-pvd-3-2-26-23-setevaya-forma-realizatsii-op.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/15230-smk-o-pvd-3-2-26-23-setevaya-forma-realizatsii-op-sig.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18819-dogovor-ob-obrazovanii-2026-vo-zakazchik-fiz-litso-i-nesovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18817-dogovor-ob-obrazovanii-2026-vo-zakazchik-yur-litso-i-sovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18818-dogovor-ob-obrazovanii-2026-vo-zakazchik-fiz-litso-i-sovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18816-dogovor-ob-obrazovanii-2026-vo-zakazchik-yur-litso-nesovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18815-dogovor-ob-obrazovanii-2026-vo-zakazchik-obuchayushchijsya-fiz-litso.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18814-dogovor-ob-obrazovanii-2026-vo-aspirantura-zakazchik-obuchayushchijsya-fiz-litso.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18813-dogovor-ob-obrazovanii-2026-vo-aspirantura-zakazchik-yur-litso-i-sovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18812-dogovor-ob-obrazovanii-2026-spo-zakazchik-fiz-litso-i-nesovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18811-dogovor-ob-obrazovanii-2026-spo-zakazchik-fiz-litso-i-sovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18809-dogovor-ob-obrazovanii-2026-spo-zakazchik-yur-litso-i-nesovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18810-dogovor-ob-obrazovanii-2026-spo-zakazchik-yur-litso-i-sovershennoletnij.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/782-obraztsy-dogovorov-i-zayavlenij/18808-dogovor-ob-obrazovanii-2026-spo-zakazchik-obuchayushchijsya-fiz-litso.html",
+    "error": "Сайт вернул HTTP 500."
+  },
+  {
+    "source": "https://www.magtu.ru/attachments/article/7735/prilojenie_1.docx",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/sport_klub_1.pdf",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/7629-kopiya-prikaza-o-federalnom-gosudarstvennom-byudzhetnom-obrazovatelnom-uchrezhdenii-vysshego-professionalnogo-obrazovaniya-magnitogorskogo-gosudarstvennogo-tekhnicheskogo-universiteta-im-g-i-nosova.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11532-pravila-vnutrennego-rasporyadka-obuchayushchikhsya-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/17135-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11533-pravila-vnutrennego-trudovogo-rasporyadka.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11534-pravila-vnutrennego-trudovogo-rasporyadka-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/16984-dopolnitelnoe-soglashenie-k-kollektivnomu-dogovoru.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11536-kollektivnyj-dogovor-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/16983-dopolnitelnoe-soglashenie-k-kollektivnomu-dogovoru-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/16795-soglashenie-mezhdu-administratsiej-i-pervichnoj-profsoyuznoj-organizatsiej-studentov-i-aspirantov-mgtu-im-g-i-nosova-2024-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/16794-soglashenie-mezhdu-administratsiej-i-pervichnoj-profsoyuznoj-organizatsiej-studentov-i-aspirantov-mgtu-im-g-i-nosova-2024.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15248-pravila-priema.html",
+    "error": "Размер загрузки превышает установленный предел."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15055-polozhenie-o-vsoko-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15249-pravila-priema-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/230-aspirantura/15234-pravila-priema-v-aspiranturu-2024.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/230-aspirantura/15241-pravila-priema-v-aspiranturu-2024-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15570-pravila-priema-spo-mpk-2024-versiya-1-s-01-marta-2024.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15571-pravila-priema-spo-mpk-2024-versiya-2-s-01-maya-2024.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15574-pravila-priema-spo-mpk-2024-versiya-1-s-01-marta-2024-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/14170-pravila-priema-na-obuchenie-po-obrazovatelnym-programmam-srednego-professionalnogo-obrazovaniya-na-2023-2024-uchebnyj-god-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/15696-pravila-priema-grazhdan-na-obuchenie-po-osnovnoj-obrazovatelnoj-programme-srednego-obshchego-obrazovaniya-na-2024-2025-uchebnyj-god-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15704-dlya-lits-postupayushchikh-na-programmy-bakalavriata-i-programmy-spetsialiteta-v-sootvetstvii-s-osobennostyami-priema-na-obuchenie-v-mgtu-im-g-i-nosova.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15705-dlya-lits-postupayushchikh-na-programmy-bakalavriata-i-programmy-spetsialiteta-v-sootvetstvii-s-osobennostyami-priema-na-obuchenie-v-mgtu-im-g-i-nosova-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/14168-pravila-priema-grazhdan-na-obuchenie-po-osnovnoj-obrazovatelnoj-programme-srednego-obshchego-obrazovaniya-na-2023-2024-uchebnyj-god-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/attachments/article/14679/Особенности_приема_лиц_приграничных_территорий_дополнения.pdf",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15615-dopolneniya-osobennostej-priema-na-obuchenie-po-programmam-bakalavriata-programmam-spetsialiteta-lits-obuchavshikhsya-v-obrazovatelnykh-organizatsiyakh-raspolozhennykh-na-prigranichnykh-territoriyakh-rf-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15578-dopolneniya-v-pp-p-5-ot-28-02-2024.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17519-izmeneniya-v-osebennosti-priema-ot-14-maya-2025-goda.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/732-informirovanie-o-prieme-2025/17520-izmeneniya-v-osebennosti-priema-ot-14-maya-2025-goda-pdf-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15616-dopolneniya-v-pravila-priema-na-obuchenie.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15612-dopolneniya-v-pravila-priema-ot-13-marta-2024-g.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/687-informirovanie-o-prieme-2024/15613-dopolneniya-ot-13-marta-2024-g-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/13088-polozhenie-o-tekushchem-kontrole-uspevaemosti-obuchayushchikhsya-v-proektnoj-shkole-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/11530-poryadok-oformleniya-vozniknoveniya-priostanovleniya-i-prekrashcheniya-otnoshenij-mezhdu-obrazovatelnoj-organizatsiej-i-obuchayushchimisya-i-ili-roditelyami-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/15863-osnovnye-polozheniya-uchetnoj-politiki-s-09-01-2024-g.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/15865-osnovnye-polozheniya-uchetnoj-politiki-2024-g-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/269-dokumenty/13221-smk-uk-33-17-polozhenie-o-finansovoj-strukture-universiteta-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14353-prikaz-ob-ustanovlenii-stoimosti-vo-na-2023-2024-uch-g-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14352-prikaz-ob-ustanovlenii-stoimosti-spo-na-2023-2024-uch-g-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14344-prikaz-o-realizatsii-programm-dopolnitelnogo-obrazovaniya-v-fgbou-vo-mgtu-im-g-i-nosova-idpo-gorizont-v-2023-godu-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14081-prikaz-o-realizatsii-programm-dopolnitelnogo-obrazovaniya-v-fgbou-vo-mgtu-im-g-i-nosova-idpo-gorizont-v-2023-godu.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/11689-smk-o-re-30-21-poryadok-klassifikatsii-informatsionnoj-produktsii-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/11694-smk-o-re-74-20-poryadok-i-usloviya-prisutstviya-detej-na-meropriyatiyakh-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/11698-smk-o-re-75-20-poryadok-provedeniya-protsedur-po-zashchite-detej-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14338-prikaz-ob-ustanovlenii-stoimosti-vo-na-2023-2024-uch-g.html",
+    "error": "Ошибка соединения с сайтом. Повторите запрос позже."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15986-utverzhdennyj-dogovor-fl-pprs-ppkrs-dlya-sovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14339-prikaz-ob-ustanovlenii-stoimosti-spo-na-2023-2024-uch-g.html",
+    "error": "Ошибка соединения с сайтом. Повторите запрос позже."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15985-utverzhdennyj-dogovor-fl-pprs-ppkrs-dlya-nesovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15984-utverzhdennyj-dogovor-s-fl-pp-kpk-dlya-sovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15983-utverzhdennyj-dogovor-s-fl-pp-kpk-dlya-nesovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15982-utverzhdennyj-dogovor-testirovanie-sovershen.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15981-utverzhdennyj-dogovor-testirovanie-nesvershen.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15980-utverzhdennyj-dogovor-s-yurlitsom-pp-kpk-dolg-kratkosr.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15979-utverzhdennyj-dogovor-doop-dlya-sovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15978-utverzhdennyj-dogovor-doop-dlya-nesovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15977-utverzhdennyj-dogovor-alyans-fransez-dlya-sovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15976-utverzhdennyj-dogovor-alyans-fransez-dlya-nesovershennoletnikh.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15975-utverzhdennyj-ramochnyj-dogovor-doop.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/710-dogovory-gorizont/15974-utverzhdennyj-ramochnyj-dogovor.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/component/jdownloads/send/710-dogovory-gorizont/15974-utverzhdennyj-ramochnyj-dogovor.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14351-dogovor-ob-okazanii-platnykh-dopolnitelnykh-obrazovatelnykh-uslug-sig.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/12628-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-fiz-litso.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/270-7-platnye-obrazovatelnye-uslugi/14304-dogovor-ob-okazanii-platnykh-dopolnitelnykh-obrazovatelnykh-uslug.html",
+    "error": "В PDF нет текстового слоя. Требуется OCR; в этот комплект распознавание сканов не включено."
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/12627-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-fiz-litso-roditel.html",
+    "error": "Слишком мало содержательного русского текста"
+  },
+  {
+    "source": "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/12629-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-yur-litso.html",
+    "error": "Слишком мало содержательного русского текста"
+  }
+]

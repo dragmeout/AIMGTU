@@ -4,3 +4,7 @@ runtime/
 logs/
 __pycache__/
 *.pyc
+/data/documents/
+/data/indices/
+/data/sources.csv
+/data/corpus_expansion.json

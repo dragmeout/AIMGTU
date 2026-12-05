@@ -1,0 +1,1 @@
+cherrystudio://providers/api-keys?v=1&data=ewogICJpZCI6ICJvbGxhbWEiLAogICJiYXNlVXJsIjogImh0dHA6Ly8xMjcuMC4wLjE6MTE0NDIiLAogICJhcGlLZXkiOiAib2xsYW1hIiwKICAidHlwZSI6ICJvbGxhbWEiCn0=

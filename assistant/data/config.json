@@ -1,0 +1,12 @@
+{
+  "ollama_url": "http://127.0.0.1:11441",
+  "mcp_port": 11442,
+  "chat_model": "qwen3.5:9b",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "context": 8192,
+  "max_output_tokens": 1600,
+  "temperature": 0.2,
+  "chat_thinking": false,
+  "offline": false,
+  "cherry_profile": "runtime/cherry/data"
+}

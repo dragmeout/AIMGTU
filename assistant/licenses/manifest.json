@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Cherry-Studio-COPYING.txt",
+    "url": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/c60cd41a66d50920d75950fe3ed614c23bdeacca/LICENSE",
+    "bytes": 34523,
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+  },
+  {
+    "file": "Ollama-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/ollama/ollama/v0.40.15/LICENSE",
+    "bytes": 1058,
+    "sha256": "5934ed2ce0d15154bcdb9c85203210abac0da4314af34081e36df4599f90b226"
+  },
+  {
+    "file": "Cherry-Studio-source.tar.gz",
+    "url": "https://codeload.github.com/CherryHQ/cherry-studio/tar.gz/c60cd41a66d50920d75950fe3ed614c23bdeacca",
+    "bytes": 35018033,
+    "sha256": "5e36c05c2f3c214afed5c3ba308c14fa4567e661f51a03a7181b66efad7b983b"
+  }
+]

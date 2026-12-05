@@ -1,0 +1,1500 @@
+{
+  "embedding_model": "qwen3-embedding:0.6b",
+  "embedding_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "chunks": 2761,
+  "positive_cases": 13,
+  "negative_cases": 4,
+  "candidate_seconds": 4.492,
+  "experiments": {
+    "top_k": [
+      {
+        "value": 2,
+        "hits": 12,
+        "negative_admissions": 0,
+        "average_chunks": 1.53,
+        "cases": {
+          "ORD-02": {
+            "hit": false,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      },
+      {
+        "value": 5,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.53,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      },
+      {
+        "value": 8,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 5.18,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/diss_sovet_new.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/laboratoriya_obrabot_material.pdf",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/17134-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/component/jdownloads/send/270-7-platnye-obrazovatelnye-uslugi/14643-obrazets-zayavleniya-na-vozvrat.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/studencheskij-gorodok.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://www.magtu.ru/sveden/paid_edu/zayavlenie-na-poluchenie-spravki-fns.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/572-primery-dogovorov/11420-dogovor-ob-okazanii-platnykh-obrazovatelnykh-uslug-fiz-litso.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/upravl_communicac.pdf",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 6,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/umu.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://lib.magtu.ru"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/document.html",
+              "https://www.magtu.ru/campus/profsojuzy/pervichnaya-profsoyuznaya-organizatsiya-studentov-i-aspirantov-mgtu-im-g-i-nosova.html",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/17134-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/14165-pravila-priema-grazhdan-na-obuchenie-po-osnovnoj-obrazovatelnoj-programme-srednego-obshchego-obrazovaniya-na-2023-2024-uchebnyj-god.html",
+              "https://www.magtu.ru/sveden/paid_edu/zayavlenie-na-poluchenie-spravki-fns.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 8,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/otdel_deloproizvodstva.pdf"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      }
+    ],
+    "similarity": [
+      {
+        "value": 0.45,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.82,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/tsentr_tsotiio.pdf"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      },
+      {
+        "value": 0.55,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.53,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      },
+      {
+        "value": 0.65,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.0,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/laboratoriya_obrabot_material.pdf",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/17134-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 4,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/327-11-pravila-priema-obuchayushchikhsya/14165-pravila-priema-grazhdan-na-obuchenie-po-osnovnoj-obrazovatelnoj-programme-srednego-obshchego-obrazovaniya-na-2023-2024-uchebnyj-god.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 1,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 1,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      }
+    ],
+    "keyword_weight": [
+      {
+        "value": 0,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.53,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/diss_sovet_new.pdf"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/o-nas",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/sveden/document.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      },
+      {
+        "value": 0.1,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.53,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sotcialnye-sluzhby/otdel-po-sotsialnym-voprosam.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      },
+      {
+        "value": 0.2,
+        "hits": 13,
+        "negative_admissions": 0,
+        "average_chunks": 3.53,
+        "cases": {
+          "ORD-02": {
+            "hit": true,
+            "selected": 3,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/doc/document/смк_о_ре_3_4_3_23_режим_занятий_обучающихся.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html"
+            ]
+          },
+          "ORD-03": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/actual/fajlovyj-arkhiv/send/269-dokumenty/18898-smk-pvd-3-2-77-26-versiya-1-poryadok-organizatsii-i-provedeniya-promezhutochnoj-attestatsii-obuchayushchikhsya-v-universitete.html"
+            ]
+          },
+          "ORD-04": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/alumni/instruktsiya-studentu-pri-poluchenii-diploma-i-prilozheniya-k-diplomu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html"
+            ]
+          },
+          "ORD-05": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/servisy-sajta/generator-kvitantsij.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf",
+              "https://www.magtu.ru/sveden/paid_edu.html"
+            ]
+          },
+          "ORD-06": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/sluzhby/sluzhby-upravleniia/sektor-platnykh-uslug.html",
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/finans-econom_otdel.pdf"
+            ]
+          },
+          "ORD-07": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/upravlenie-kommunikatsij-i-marketinga/tsentr-karery-i-vzaimodejstviya-s-partnjorami.html",
+              "https://career.magtu.ru/o-nas",
+              "https://career.magtu.ru/studentu/konsultacziya",
+              "https://career.magtu.ru/studentu/proforientacziya"
+            ]
+          },
+          "ORD-08": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/studentu/resursy-dlya-obuchayushhihsya",
+              "https://career.magtu.ru/studentu/praktika",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf",
+              "https://career.magtu.ru/wp-content/uploads/2025/04/organiz_vo.pdf"
+            ]
+          },
+          "ORD-09": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://lib.magtu.ru/bibliotechno-informatsionnyj-kompleks/organizatsionnaya-struktura-bik-mgtu",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf",
+              "https://lib.magtu.ru/chitatelyu/studentu/spravochno-bibliograficheskoe-obsluzhivanie",
+              "https://www.magtu.ru/filearchive_new/struktura_universiteta/polojeniya_o_strukturnyih_podrazdeleniyah/strukturnyie_podrazdeleniya/biblio.pdf"
+            ]
+          },
+          "ORD-11": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/sveden/objects/purposeeios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/133-6-otchety-o-rezultatakh-samoobsledovaniya/15054-polozhenie-o-vsoko.html"
+            ]
+          },
+          "ORD-12": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/campus/ob-edinennyj-sovet-obuchayushchikhsya.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html",
+              "https://www.magtu.ru/servisy-sajta/fajlovyj-arkhiv/send/275-obshchezhitiya/14988-pravila-vnutrennego-rasporyadka-v-obshchezhitiyakh-studencheskogo-gorodka-universiteta.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/eios.html"
+            ]
+          },
+          "ORD-13": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/alumni/poluchenie-originalov-dokumentov-ob-obrazovanii.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/doc/priem/ПРАВИЛА_ПРИЕМА_2023_БС_версия_2_от_7_апреля.pdf",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html"
+            ]
+          },
+          "ORD-14": {
+            "hit": true,
+            "selected": 5,
+            "urls": [
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie/отдел-по-работе-с-выпускниками.html",
+              "https://www.magtu.ru/sveden/paid_edu.html",
+              "https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/diplomy-udostovereniya-svidetelstva.html",
+              "https://www.magtu.ru/sveden/struct/strukturnye-podrazdeleniya/upravleniya/uchebno-metodicheskoe-upravlenie.html"
+            ]
+          },
+          "ORD-16": {
+            "hit": true,
+            "selected": 2,
+            "urls": [
+              "https://www.magtu.ru/faq.html",
+              "https://www.magtu.ru/faq.html"
+            ]
+          },
+          "OUT-1": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-2": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-3": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          },
+          "OUT-4": {
+            "hit": null,
+            "selected": 0,
+            "urls": []
+          }
+        }
+      }
+    ]
+  }
+}

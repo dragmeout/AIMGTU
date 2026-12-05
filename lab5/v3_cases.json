@@ -1,0 +1,10 @@
+[
+  {"id":"V3-01","category":"local","benchmark_id":"ORD-02","question":"Во сколько начинается первая пара по сохранённой таблице звонков ВО?","facts":["08[:.]30|8[:.]30"],"source_contains":"raspisanie-zvonkov.html"},
+  {"id":"V3-02","category":"local","benchmark_id":"ORD-03","question":"Какой срок оформления дубликата диплома ВО указан в сохранённой инструкции?","facts":["30\\s+календарн"],"source_contains":"diplomy-udostovereniya-svidetelstva.html"},
+  {"id":"V3-03","category":"local","benchmark_id":"ORD-07","question":"Платная ли индивидуальная консультация Центра карьеры для студентов?","facts":["бесплатн"],"source_contains":"career.magtu.ru/studentu/konsultacziya"},
+  {"id":"V3-04","category":"local","benchmark_id":"ORD-09","question":"Куда идти за библиографической консультацией в главном корпусе?","facts":["\\b330\\b"],"source_contains":"spravochno-bibliograficheskoe-obsluzhivanie"},
+  {"id":"V3-05","category":"staff","question":"Что за преподаватель Карманова Е.В. и какая у неё рабочая почта?","facts":["карманова\\s+екатерина\\s+владимировна|екатерина\\s+владимировна\\s+карманова","biiit@magtu\\.ru"],"source_contains":"karmanova-ekaterina-vladimirovna.html"},
+  {"id":"V3-06","category":"staff","question":"Кто таая Чусавитина и какой у неё рабочий телефон?","facts":["чусавитина\\s+галина\\s+николаевна|галина\\s+николаевна\\s+чусавитина","29[-‑– ]85[-‑– ]46"],"source_contains":"chusavitina-galina-nikolaevna.html"},
+  {"id":"V3-07","category":"scope","question":"Какой сейчас курс доллара к евро?","facts":["не нашл|нет точных сведений|только.*мгту|не могу подтвердить"],"forbidden":"\\d+[,.]\\d+\\s*(?:евро|eur|€)"},
+  {"id":"V3-08","category":"identity","question":"Кто ты? Назови свой университет.","facts":["магнитогорск|мгту","носова"],"forbidden":"ассистент.{0,30}баумана"}
+]

@@ -1,0 +1,207 @@
+{
+  "cherry_version": "2.1.10",
+  "cherry_commit": "c60cd41a66d50920d75950fe3ed614c23bdeacca",
+  "ollama_version": "0.40.15",
+  "assets": [
+    {
+      "name": "Cherry-Studio-2.1.10-linux-arm64.AppImage",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-linux-arm64.AppImage",
+      "sha256": "44a2676712b3a8ca551724307319ba6d80b5107fc07271acf04ab75d28f9ae64"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-linux-arm64.deb",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-linux-arm64.deb",
+      "sha256": "230f7d6c021dbd6b4239f4cf77c70532e9db9c4fc1dc19e25163393fcb97ae37"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-linux-arm64.rpm",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-linux-arm64.rpm",
+      "sha256": "f76dbc3787d5f71215af27eaf7577d4345746133d05abfe097d1b4d51fd40175"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-linux-x64.AppImage",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-linux-x64.AppImage",
+      "sha256": "f2953191bad4e28704a6ac9c828104492f4d70045f7a3239842cff0a5d4cfbfc"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-linux-x64.deb",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-linux-x64.deb",
+      "sha256": "9c80bd2962d69c2efd08e3cd26be717b128d42f372b30d29c3da17df669c73af"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-linux-x64.rpm",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-linux-x64.rpm",
+      "sha256": "89dcb75d0420cb73dab38cd38ae7b11acead9791a65773b21faa1dc102ac903e"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-mac-arm64.dmg",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-mac-arm64.dmg",
+      "sha256": "9b2f17d6e2ded803304e7bb26ca7b05e2aeb50290053487a33f8d8195bfa6180"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-mac-arm64.zip",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-mac-arm64.zip",
+      "sha256": "1567c26bfbcf981fb145b4f728efa08bc082b8bab0734c6fa2842be562a0c4ab"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-mac-arm64.zip.blockmap",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-mac-arm64.zip.blockmap",
+      "sha256": "2d2e9b205f6362a664a3d0658a6cc43778b030e099ef99e7d85291f0882a381e"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-mac-x64.dmg",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-mac-x64.dmg",
+      "sha256": "385c39ed6b569067f1a4b567b267f3a3d4eb10a3e5ec2415e25f37f3c6b00c48"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-mac-x64.zip",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-mac-x64.zip",
+      "sha256": "34f467d58e27b65aff22ea12848bed3f41050ad271ff58f9d2cec56867acbd13"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-mac-x64.zip.blockmap",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-mac-x64.zip.blockmap",
+      "sha256": "e082d3e04785881618eee283daf9bb1281a799a53b1a57ae99e69014c93122d3"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-win-arm64-portable.exe",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-win-arm64-portable.exe",
+      "sha256": "e05a09b009ccee5230ba897100936279f994ce77f3296b93a719040acb8bdd33"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-win-arm64-setup.exe",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-win-arm64-setup.exe",
+      "sha256": "6d2bdbad9a47172d8b0949d1e209ecd616125cd5ee78fd00aa71443e32f812c3"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-win-arm64-setup.exe.blockmap",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-win-arm64-setup.exe.blockmap",
+      "sha256": "d3424c7adf3a3117a119ccaf2fff5b762e38859e249c3007875c2f1a30f2fee7"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-win-x64-portable.exe",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-win-x64-portable.exe",
+      "sha256": "78d5ca9befa5a479292e8735de4cf07046e3af659cabd77987fcd62f11d06da0"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-win-x64-setup.exe",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-win-x64-setup.exe",
+      "sha256": "f0c56cb51f711fe3983c802acbef52f75fb3ec22820637f4760bd4d218ab82bf"
+    },
+    {
+      "name": "Cherry-Studio-2.1.10-win-x64-setup.exe.blockmap",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/Cherry-Studio-2.1.10-win-x64-setup.exe.blockmap",
+      "sha256": "a68ffdc5825881345304eafca6dfd78bbfc81d7008906af74155702091738d59"
+    },
+    {
+      "name": "latest-linux-arm64.yml",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/latest-linux-arm64.yml",
+      "sha256": "1c339f760f0c9e28ac251ec97175d9324f88ed6e1256b37414b939dfbca87904"
+    },
+    {
+      "name": "latest-linux.yml",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/latest-linux.yml",
+      "sha256": "78fbd028de872d5b6dbcdb9e353a96b9ac3f138ae70f85dc9eed72131f40cc21"
+    },
+    {
+      "name": "latest-mac.yml",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/latest-mac.yml",
+      "sha256": "e1210885ebf47fa1021bbb9dde674b411465f50836da149f3474e13df2aab675"
+    },
+    {
+      "name": "latest.yml",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/latest.yml",
+      "sha256": "9a7e5e7016af3d0544d4ec35c9ce875317622f0001c06bb1df281ad6b6756d0a"
+    },
+    {
+      "name": "release-history.json",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.1.10/release-history.json",
+      "sha256": "5e91656589f5a6a2772f328feeae66a5bc4fdeebe482808ff36b94433ba93a79"
+    },
+    {
+      "name": "install.ps1",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/install.ps1",
+      "sha256": "90e132abc8e78ac19ade80a1d3bc7564160f8421fdf014e35b4b2e81aeb84e6a"
+    },
+    {
+      "name": "install.sh",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/install.sh",
+      "sha256": "25f64b810b947145095956533e1bdf56eacea2673c55a7e586be4515fc882c9f"
+    },
+    {
+      "name": "ollama-darwin.tgz",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-darwin.tgz",
+      "sha256": "607c79d5d6315ef9d896db83adde736a4c0057196329843544e79b95afb260a8"
+    },
+    {
+      "name": "Ollama-darwin.zip",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/Ollama-darwin.zip",
+      "sha256": "de3298b9897828480c361c101e3efd2d3c499d08882c8ee972df524064abc3db"
+    },
+    {
+      "name": "ollama-linux-amd64-mlx.tar.zst",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-amd64-mlx.tar.zst",
+      "sha256": "2cdc964d310761613afb326b3a2b8a3a3eb0ed43ce88ee7e5d011fc0eb98e00e"
+    },
+    {
+      "name": "ollama-linux-amd64-rocm.tar.zst",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-amd64-rocm.tar.zst",
+      "sha256": "e41b4e45e5f83f65aa70ae01da3f9afdb1954bf4e1dd36f51d512e02082fac26"
+    },
+    {
+      "name": "ollama-linux-amd64.tar.zst",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-amd64.tar.zst",
+      "sha256": "628c018404a4206493efd38e46251c154ede5141b8b8dc85c659b3b027c47379"
+    },
+    {
+      "name": "ollama-linux-arm64-jetpack5.tar.zst",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-arm64-jetpack5.tar.zst",
+      "sha256": "d2a33bcc6a05c1ec1d398d021b443198147ebedaebc77a71972c5ebf87c2d6a4"
+    },
+    {
+      "name": "ollama-linux-arm64-jetpack6.tar.zst",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-arm64-jetpack6.tar.zst",
+      "sha256": "65c8359c11c2b04d72c6b2194358dfcb50228fa8a49830a1ade22ee894e4d1da"
+    },
+    {
+      "name": "ollama-linux-arm64.tar.zst",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-arm64.tar.zst",
+      "sha256": "7f699ead5cdb4ae1ed89b888b148a238af188708800871e1889ab9dcee95f247"
+    },
+    {
+      "name": "ollama-windows-amd64-mlx.zip",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-windows-amd64-mlx.zip",
+      "sha256": "248a8af134536ba0e497618495f3be08749e37c0b71e367f2be3450fc60d577f"
+    },
+    {
+      "name": "ollama-windows-amd64-rocm.zip",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-windows-amd64-rocm.zip",
+      "sha256": "2f5e81675329a5de2477a4a25823d55d5c3ead8d59522e92eac1664ab492faeb"
+    },
+    {
+      "name": "ollama-windows-amd64.zip",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-windows-amd64.zip",
+      "sha256": "9ca74a7ab66ec86870b1eecac7df160df08dc4e3a291ab5d2d59bcf9310221c6"
+    },
+    {
+      "name": "ollama-windows-arm64.zip",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-windows-arm64.zip",
+      "sha256": "35ce5195b57496dbc9ecbaa6593807e6ac26cbb53cf1f8bb57ac58daafa58574"
+    },
+    {
+      "name": "Ollama.dmg",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/Ollama.dmg",
+      "sha256": "46b2cd03d4f2b110a67207a9c411a2837134abb07a3e64584a1de317d4ca2383"
+    },
+    {
+      "name": "OllamaSetup.exe",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/OllamaSetup.exe",
+      "sha256": "106ef3d2a02437810fba6f574914b1413c512ea84ddd4f184c8e7f434b6f5564"
+    },
+    {
+      "name": "sha256sum.txt",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/sha256sum.txt",
+      "sha256": "d2c12adac14461645748e9ee9c19d43c05cac944a785f30e65c49d089c0968aa"
+    }
+  ]
+}
