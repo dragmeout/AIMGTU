@@ -102,6 +102,16 @@ class UniversityTests(unittest.TestCase):
         self.assertEqual((content+footer).count('**Источники:**'), 1)
         self.assertNotIn('старая ссылка',content+footer)
 
+    def test_benchmark_checks_main_address_and_reference(self):
+        body = '455000, г. Магнитогорск, проспект Ленина, д. 38 [1].'
+        footer = '\n\n**Источники:**\n[1] Реквизиты (https://magtu.ru/rq.html)'
+        self.assertFalse(check(body + footer, 'address'))
+        for invalid in (body.replace('38', '36'), body.replace('455000', '455001'),
+                        body.replace('Ленина', 'Косоротова'), body.replace('38', '38/2'),
+                        body + ' Филиал в Белорецке.', body.replace('[1]', '[2]')):
+            self.assertTrue(check(invalid + footer, 'address'))
+        self.assertIn('source', check(body + footer.replace('/rq.html', '/'), 'address'))
+
     def test_import_consistency(self):
         profile = json.loads((ROOT/'imports/assistant.json').read_text(encoding='utf-8'))[0]
         self.assertEqual(profile['name'], university.NAME)

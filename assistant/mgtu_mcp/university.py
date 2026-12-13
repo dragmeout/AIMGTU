@@ -73,6 +73,35 @@ def mentions_foreign(text):
     return bool(FOREIGN.search(value) or FOREIGN.search(value.translate(str.maketrans('abcekmoptyx', 'авсекмортух'))))
 
 
+_UNIVERSITY = (
+    r'(?:мгту|(?:(?:ваш(?:его)?|наш(?:его)?|твой|твоего|этот|этого)\s+)?(?:вуз|университет)(?:а)?|'
+    r'магнитогорск(?:ий|ого) государственн(?:ый|ого) техническ(?:ий|ого) университет(?:а)?)'
+    r'(?:\s+(?:(?:им\.?|имени)\s*)?(?:г\.\s*и\.\s*)?носова)?'
+)
+_MAIN_BUILDING = rf'(?:главн(?:ый|ого) корпус(?:а)?(?:\s+{_UNIVERSITY})?)'
+_LOCATION = rf'(?:{_UNIVERSITY}|{_MAIN_BUILDING})'
+_MAIN_ADDRESS = re.compile(
+    rf'(?:(?:(?:какой|точный|почтовый|юридический|официальный|фактический) +)*адрес(?: у)? {_LOCATION}'
+    rf'|{_LOCATION} адрес'
+    rf'|(?:(?:где|по какому адресу) (?:находится|расположен) |где ){_LOCATION}'
+    rf'|{_LOCATION} где (?:находится|расположен))'
+    rf'(?: (?:находится|расположен|в магнитогорске))?'
+)
+
+
+def is_main_address(text):
+    text = normalize(text).translate(str.maketrans('', '', '«»"'))
+    text = re.sub(
+        r'^(?:(?:проверь|поищи|найди|посмотри)'
+        r'(?: (?:в интернете|на сайте(?: мгту)?|онлайн))?|'
+        r'подскажи(?:те)?|скажи(?:те)?|напиши(?:те)?|назови(?:те)?|укажи(?:те)?)'
+        r'[\s,:]+(?:пожалуйста[\s,:]+)?', '', text,
+    )
+    if re.match(r'^где .*\b(?:твой|ваш) (?:вуз|университет)\b', text):
+        return False
+    return bool(_MAIN_ADDRESS.fullmatch(text.strip(' ?!.,:')))
+
+
 def invalid_answer(answer):
     value = normalize(answer).replace('*', '')
     return mentions_foreign(value) or bool(re.search(
@@ -126,6 +155,8 @@ def resolve(latest, previous):
         return '', IDENTITY + '\n\nПомогу найти документы, расписание, рабочие контакты преподавателей и разобраться в правилах вуза.'
     if mentions_foreign(text) and not local_correction(text):
         return '', BOUNDARY if topic and not IDENTITY_QUESTION.search(text) else IDENTITY
+    if is_main_address(text):
+        return text, None
     if IDENTITY_QUESTION.search(text) and not topic:
         return '', IDENTITY
     if re.fullmatch(r'(?:мгту|(?:а )?(?:вы|ты) (?:откуда|из какого (?:вуза|универа))|где (?:ваш|твой) вуз|(?:а )?(?:какой|что за) (?:это )?(?:вуз|университет)|(?:а )?в каком городе)[?!. ]*', text):

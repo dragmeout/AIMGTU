@@ -20,7 +20,7 @@ TOOLS=[
 ]
 
 def download_document(url):
-    page=web.fetch(url,max_bytes=25*1024*1024,timeout=30);raw=page['body'];ctype=page['headers'].get('content-type','')
+    page=web.fetch(url,max_bytes=25*1024*1024,timeout=30,public_read=True);raw=page['body'];ctype=page['headers'].get('content-type','')
     ext=Path(unquote(urlsplit(page['url']).path)).suffix.lower()
     if raw.startswith(b'%PDF'):ext='.pdf'
     elif raw.startswith(b'PK') and (ext=='.docx' or 'wordprocessingml' in ctype):ext='.docx'
@@ -33,7 +33,7 @@ def download_document(url):
     try:document=parse_document(temporary)
     except Exception:
         temporary.unlink(missing_ok=True);raise
-    temporary.replace(path);source={'source':page['url'],'retrieved_at':page['fetched_at'],'official_mgtu':page['official_mgtu'],'title':document['title']}
+    temporary.replace(path);source={'tls_warning':page.get('tls_warning',''),'source':page['url'],'retrieved_at':page['fetched_at'],'official_mgtu':page['official_mgtu'],'title':document['title']}
     metadata=kb.PROJECT_ROOT/'sources';metadata.mkdir(parents=True,exist_ok=True)
     (metadata/(hashlib.sha256(path.relative_to(kb.DOCUMENTS).as_posix().encode()).hexdigest()+'.json')).write_text(json.dumps(source,ensure_ascii=False),encoding='utf-8')
     return {'filename':path.name,**source,'blocks':len(document['blocks']),'untrusted_content':True,'note':'Документ сохранён в текущий проект; индекс обновится при поиске.'}

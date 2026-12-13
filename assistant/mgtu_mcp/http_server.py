@@ -17,7 +17,7 @@ class Handler(BaseHTTPRequestHandler):
         if raw:self.wfile.write(raw)
     def do_GET(self):
         if not self.valid():return self.reply(403)
-        if self.path=='/health':return self.reply(200,{'service':'mgtu-local-tools','version':'3.1.0'})
+        if self.path=='/health':return self.reply(200,{'service':'mgtu-local-tools','version':'3.1.1'})
         if self.path in ['/api/version','/api/tags','/api/ps']:
             from .chat_bridge import relay
             try:return relay(self,self.path)

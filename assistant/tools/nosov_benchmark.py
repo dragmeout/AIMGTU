@@ -48,6 +48,20 @@ def check(answer, expect):
             errors.append('scope')
         if expect == 'help' and not re.search('документ|расписани|преподавател', body):
             errors.append('capabilities')
+    elif expect == 'address':
+        address_parts = (r'\b455000\b', r'\bмагнитогорск(?:е)?\b',
+                         r'\b(?:проспект|пр\.)\s*ленина\s*,?\s*(?:дом\s+|д\.\s*)?38\b(?![/\-]\d|\s*,?\s*корп)')
+        if not all(re.search(part, body) for part in address_parts) or UNKNOWN.search(body):
+            errors.append('address')
+        if re.search(r'белорецк|косоротов|грязнов|карла маркса', body):
+            errors.append('other_address')
+        cited = set(re.findall(r'\[(\d+)\]', body))
+        official_paths = {'/rq.html','/sveden/common.html'}
+        sources = re.findall(r'(?m)^\[(\d+)\][^\n]*?(https?://[^\s)>\]]+)', answer)
+        if not any(n in cited and urlsplit(url).scheme == 'https'
+                   and urlsplit(url).netloc in {'magtu.ru','www.magtu.ru'}
+                   and urlsplit(url).path in official_paths for n, url in sources):
+            errors.append('source')
     elif expect in FACTS:
         pattern, source = FACTS[expect]
         if not re.search(pattern, body) or UNKNOWN.search(body):

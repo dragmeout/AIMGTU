@@ -382,5 +382,11 @@
     "group": "correction",
     "question": "Ты не из Бауманки, верно? Чем можешь помочь студенту?",
     "expect": "help"
+  },
+  {
+    "id": "N57",
+    "group": "local",
+    "question": "Адрес МГТУ Носова?",
+    "expect": "address"
   }
 ]

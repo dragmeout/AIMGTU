@@ -70,10 +70,79 @@ class GroundingTest(unittest.TestCase):
             r=web.web_search('Где найти страницу преподавателя кафедры?')
         called=[c.args[0] for c in f.call_args_list]
         self.assertTrue(all(web.official(u) for u in called));self.assertEqual(len(called),1)
-        self.assertEqual(r['results'][0]['url'],'https://www.magtu.ru/staff/personalnye-stranitsy-prepodavatelej.html')
+        self.assertEqual(r['results'][0]['url'],'https://magtu.ru/staff/personalnye-stranitsy-prepodavatelej.html')
         self.assertTrue(all(web.official(x['url']) for x in r['results']))
         hits=web.catalogue_search('правила внутреннего распорядка в общежитиях')
         self.assertTrue(hits and 'obshchezhit' in hits[0]['url'])
+
+    def test_live_site_alias_and_explicit_search(self):
+        self.assertEqual(web.main_site_url('https://www.magtu.ru/page?a=1'), 'https://magtu.ru/page?a=1')
+        for other in ['https://www.magtu.ru.example.org/', 'https://career.magtu.ru/', 'https://www.magtu.ru:1234/']:
+            self.assertEqual(web.main_site_url(other),other)
+        page = {'url':'https://magtu.ru/grants', 'title':'Стипендии', 'text':'Условия', 'score':0.8, 'fetched_at':'2026-12-13'}
+        with Project(), patch.object(grounding, 'official_passages',return_value=([page],[])) as search:
+            self.assertEqual(grounding.retrieve('Когда назначают стипендию?')['origin'],'knowledge_base')
+            search.assert_not_called()
+            self.assertEqual(grounding.retrieve('Проверь на сайте МГТУ: стипендия')['origin'],'official_site')
+            self.assertEqual(search.call_args.args[0],'стипендия')
+
+    def test_certificate_exception_is_scoped(self):
+        import ssl
+        from unittest.mock import MagicMock
+        for host,code,public in [('lib.magtu.ru',62,True), ('magtu.ru',10,True),
+                                 ('career.magtu.ru',10,False), ('example.com',10,True)]:
+            error=ssl.SSLCertVerificationError()
+            error.verify_code=code
+            with patch('socket.create_connection') as connect, patch('ssl.create_default_context') as context:
+                context.return_value.wrap_socket.side_effect=error
+                with self.assertRaises(ssl.SSLCertVerificationError):
+                    web.connect_https('127.0.0.1',443,host,1,public)
+                self.assertEqual(connect.call_count,1)
+        error=ssl.SSLCertVerificationError()
+        error.verify_code=10
+        standard, retry = MagicMock(), MagicMock()
+        standard.wrap_socket.side_effect=error
+        retry.verify_flags=0
+        retry.wrap_socket.return_value.getpeercert.return_value={
+            'notBefore':'Jan  1 00:00:00 2020 GMT','notAfter':'Jan  1 00:00:00 2021 GMT'}
+        with patch('socket.create_connection'), patch('ssl.create_default_context', side_effect=[standard,retry]):
+            _, expired = web.connect_https('127.0.0.1',443,'lib.magtu.ru',1,True)
+            self.assertTrue(expired)
+            self.assertEqual(retry.verify_flags,web.NO_CHECK_TIME)
+        source={'title':'Библиотека','url':'https://lib.magtu.ru/','tls_warning':'Срок сертификата истёк: lib.magtu.ru'}
+        footer=grounding.sources_footer({'origin':'official_site','sources':[source]},'Ответ [1]')
+        self.assertIn(source['tls_warning'],footer)
+
+    def test_main_address_routes_to_requisites_and_uses_labelled_snapshot(self):
+        for question in ('Адрес МГТУ НОСОВА?', 'Где находится МГТУ им. Г. И. Носова?',
+                         'Проверь на сайте МГТУ: адрес главного корпуса'):
+            query, _ = grounding.question_from([{'role':'user','content':question}])
+            self.assertIsNotNone(query)
+            self.assertTrue(grounding.university.is_main_address(query))
+        for question in ('Адрес филиала МГТУ Носова?', 'Где находится колледж МГТУ?',
+                         'Адрес электронной почты МГТУ Носова?'):
+            self.assertFalse(grounding.university.is_main_address(question))
+
+        address = '455000, г. Магнитогорск, пр. Ленина, 38'
+        page = {'url':'https://magtu.ru/rq.html','fetched_at':'2026-12-13',
+                'text':f'Адрес: {address}\nТелефон: 123'}
+        with patch.object(web, 'fetch_page', return_value=page):
+            result = grounding.retrieve('Адрес МГТУ Носова?')
+            self.assertEqual(result['origin'], 'official_site')
+            self.assertEqual(result['sources'][0]['text'], f'Адрес: {address}')
+
+        with Project(), kb.connect() as db:
+            base = {'source':'https://www.magtu.ru/sveden/common.html','title':'Основные сведения'}
+            for locator, value in (('Образовательная организация → Филиал', '453500, г. Белорецк'),
+                                   ('Образовательная организация', address)):
+                meta = json.dumps({**base,'locator':locator}, ensure_ascii=False)
+                db.execute('INSERT INTO chunks (content, metadata) VALUES (?, ?)',
+                           (f'Адрес местонахождения: {value}', meta))
+            db.commit()
+            with patch.object(web, 'fetch_page', side_effect=web.WebError('Нет связи')):
+                result = grounding.retrieve('Адрес МГТУ Носова?')
+                self.assertEqual(result['origin'], 'knowledge_base')
+                self.assertEqual(result['sources'][0]['text'], f'Адрес местонахождения: {address}')
 
     def test_question_routing(self):
         q,latest=grounding.question_from([{'role':'user','content':'Кто ректор МГТУ?'},{'role':'assistant','content':'...'},{'role':'user','content':'А его телефон?'}])

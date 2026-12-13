@@ -55,21 +55,71 @@ def safe_target(url):
     target=quote(p.path or '/',safe='/%:@!$&\'()*+,;=-._~')+('?' + quote(p.query,safe='=&?/:@!$\'()*+,;%-._~') if p.query else '')
     return p.scheme,host,port,ips,target
 
-def fetch(url,max_bytes=3_000_000,timeout=22):
+def main_site_url(url):
+    # Only the university's exact HTTPS alias shares the main site's paths.
+    parts = urlsplit(url)
+    if parts.scheme == 'https' and parts.netloc.lower() in ('www.magtu.ru', 'www.magtu.ru:443'):
+        return parts._replace(netloc='magtu.ru').geturl()
+    return url
+
+
+# OpenSSL X509_V_FLAG_NO_CHECK_TIME, not exposed by Python's VerifyFlags.
+NO_CHECK_TIME = 0x200000
+EXPIRED_HOSTS = frozenset({'lib.magtu.ru', 'career.magtu.ru'})
+
+
+def connect_https(ip, port, host, timeout, allow_expired):
+    def handshake(context):
+        with socket.create_connection((ip, port), timeout=timeout) as raw:
+            return context.wrap_socket(raw, server_hostname=host)
+
+    try:
+        return handshake(ssl.create_default_context()), False
+    except ssl.SSLCertVerificationError as error:
+        # X509_V_ERR_CERT_HAS_EXPIRED. Other validation failures must propagate.
+        if (error.verify_code != 10 or not allow_expired or host not in EXPIRED_HOSTS
+                or host not in allowed_hosts() or port != 443):
+            raise
+        context = ssl.create_default_context()
+        context.verify_flags |= NO_CHECK_TIME
+        channel = handshake(context)
+        try:
+            cert = channel.getpeercert()
+            now = time.time()
+            if not ssl.cert_time_to_seconds(cert['notBefore']) <= ssl.cert_time_to_seconds(cert['notAfter']) < now:
+                raise error
+        except Exception:
+            channel.close()
+            raise
+        return channel, True
+
+
+def fetch(url,max_bytes=3_000_000,timeout=22,*,public_read=False):
+    expired_hosts = set()
     start=time.monotonic();history=[]
     for _ in range(6):
+        url = main_site_url(url)
         scheme,host,port,ips,target=safe_target(url)
+        if expired_hosts and scheme != 'https':
+            raise WebError('Перенаправление с HTTPS на HTTP заблокировано.')
         if time.monotonic()-start>timeout:raise WebError('Истекло время ожидания сайта.')
         connection=http.client.HTTPConnection(host,port,timeout=min(10,timeout))
         last_error=None
         for ip in ips:
             try:
-                sock=socket.create_connection((ip,port),timeout=min(8,timeout))
-                if scheme=='https':sock=ssl.create_default_context().wrap_socket(sock,server_hostname=host)
+                if scheme=='https':
+                    sock, expired = connect_https(ip, port, host, min(8,timeout), public_read and '?' not in target)
+                    if expired:
+                        expired_hosts.add(host)
+                else:
+                    sock=socket.create_connection((ip,port),timeout=min(8,timeout))
                 sock.settimeout(min(12,max(1,timeout-(time.monotonic()-start))))
                 connection.sock=sock;break
             except OSError as error:last_error=error
-        else:raise WebError('Не удалось подключиться к сайту.') from last_error
+        else:
+            if isinstance(last_error, ssl.SSLCertVerificationError):
+                raise WebError(f'Не удалось проверить сертификат {host}.') from last_error
+            raise WebError(f'Не удалось подключиться к {host}.') from last_error
         try:
             request_headers={'Host':host,'User-Agent':UA,'Accept':'text/html,application/json,application/xml,application/pdf,*/*;q=0.5','Accept-Encoding':'identity','Connection':'close'}
             connection.request('GET',target,headers=request_headers)
@@ -94,7 +144,8 @@ def fetch(url,max_bytes=3_000_000,timeout=22):
                 decoder=zlib.decompressobj(mode);raw=decoder.decompress(raw,max_bytes+1)
                 if len(raw)>max_bytes or not decoder.eof:raise WebError('Распакованная страница слишком велика.')
             public_headers={k:v for k,v in headers.items() if k in ['content-type','content-disposition','last-modified','etag']}
-            return {'url':url,'body':raw,'headers':public_headers,'fetched_at':datetime.now(timezone.utc).isoformat(),'redirects':history,'official_mgtu':official(url)}
+            warning = ('Срок сертификата истёк: ' + ', '.join(sorted(expired_hosts))) if expired_hosts else ''
+            return {'tls_warning':warning,'url':url,'body':raw,'headers':public_headers,'fetched_at':datetime.now(timezone.utc).isoformat(),'redirects':history,'official_mgtu':official(url)}
         except (OSError,http.client.HTTPException) as error:raise WebError('Ошибка соединения с сайтом. Повторите запрос позже.') from error
         finally:connection.close()
     raise WebError('Слишком много перенаправлений.')
@@ -158,6 +209,7 @@ def web_search(query,limit=6,provider='auto'):
         return -score
     unique=[]
     for r in sorted(results,key=rank):
+        r = {**r, 'url':main_site_url(r['url'])}
         if r['url'] not in seen and official(r['url']):
             seen.add(r['url']);unique.append(r)
     return {'query':query,'results':unique[:limit],'errors':errors,'fetched_at':datetime.now(timezone.utc).isoformat(),
@@ -165,7 +217,7 @@ def web_search(query,limit=6,provider='auto'):
             'note':'Только официальные сайты МГТУ. Результаты поиска — указатели: для ответа по фактам загрузите страницу через fetch_page. Если ничего не найдено, сообщите, что сведений нет.'}
 
 def fetch_page(url):
-    page=fetch(url);raw=page.pop('body');ctype=page['headers'].get('content-type','').lower()
+    page=fetch(url,public_read=True);raw=page.pop('body');ctype=page['headers'].get('content-type','').lower()
     if raw.startswith((b'%PDF',b'PK')) or 'application/pdf' in ctype or 'wordprocessingml' in ctype:
         raise WebError('Это PDF или DOCX. Используйте download_document, затем read_document по возвращённому имени файла.')
     if 'json' in ctype or raw.lstrip().startswith((b'{',b'[')):

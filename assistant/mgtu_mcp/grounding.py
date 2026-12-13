@@ -141,11 +141,13 @@ def official_passages(query,cfg):
         except Exception as error:return {'url':url,'error':str(error)}
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for page in pool.map(load,urls):
+            if page.get('error'):
+                found.setdefault('errors', []).append(page['error'])
             if page.get('text') and web.official(page.get('url','')):pages.append(page)
     candidates=[]
     for page in pages:
         for passage in _passages(page['text'])[:25]:
-            candidates.append({'title':page.get('title') or page['url'],'url':page['url'],'fetched_at':page.get('fetched_at',''),'text':passage})
+            candidates.append({'tls_warning':page.get('tls_warning',''),'title':page.get('title') or page['url'],'url':page['url'],'fetched_at':page.get('fetched_at',''),'text':passage})
     if not candidates:return [],found.get('errors',[])
     stems=kb.keyword_stems(query);qv=kb.embed([query],query=True)[0];vectors=[]
     for start in range(0,len(candidates),16):
@@ -172,9 +174,9 @@ def table_source(query):
             try:
                 page = web.fetch_page(source)
                 for line in page['text'].splitlines():
-                    if page['url'] == source and re.search(row_pattern, line):
+                    if page['url'] == web.main_site_url(source) and re.search(row_pattern, line):
                         return {'origin':'official_site','sources':[{
-                            'kind':'official_site', 'title':'Руководство МГТУ', 'url':source,
+                            'kind':'official_site', 'title':'Руководство МГТУ', 'url':page['url'],
                             'date':page['fetched_at'], 'text':line, 'locator':'Ректор',
                         }], 'errors':[]}
             except web.WebError:
@@ -200,25 +202,77 @@ def table_source(query):
     return None
 
 
+def university_address(online):
+    """Use the university's own address field instead of department addresses."""
+    if online:
+        source = 'https://magtu.ru/rq.html'
+        try:
+            page = web.fetch_page(source)
+            address = re.search(r'^Адрес:[ \t]*([^\n]+)', page['text'], flags=re.M)
+            if page['url'] == source and address and re.search(r'\b\d{6}\b', address[1]):
+                return {'origin':'official_site','sources':[{
+                    'kind':'official_site','title':'Реквизиты МГТУ им. Г. И. Носова',
+                    'url':source,'date':page['fetched_at'],'locator':'Адрес','text':address[0],
+                }], 'errors':[]}
+        except web.WebError:
+            pass  # The local snapshot provides the main address when the site is unavailable.
+
+    source = 'https://magtu.ru/sveden/common.html'
+    kb.synchronize_if_changed()
+    with kb.connect() as db:
+        rows = db.execute(
+            """SELECT content, metadata FROM chunks
+               WHERE json_extract(metadata, '$.source') IN (?, ?)
+               AND json_extract(metadata, '$.locator') = 'Образовательная организация'""",
+            (source, source.replace('https://', 'https://www.', 1)),
+        )
+        for content, metadata in rows:
+            address = re.search(r'^Адрес местонахождения:[ \t]*([^\n]+)', content, flags=re.M)
+            if address and re.search(r'\b\d{6}\b', address[1]):
+                meta = json.loads(metadata)
+                return {'origin':'knowledge_base','sources':[{
+                    'kind':'knowledge_base','title':meta['title'],'url':source,
+                    'date':meta.get('retrieved_at',''),'locator':'Адрес образовательной организации',
+                    'text':address[0],
+                }], 'errors':[]}
+    return None
+
+
 def retrieve(query):
     """Return {'origin': 'knowledge_base'|'official_site'|'none', 'sources': [...]}"""
     cfg=policy();errors=[]
+    online = cfg.get('web_fallback',True) and not kb.config().get('offline',False)
+    explicit = re.search(r'\b(?:в интернете|на сайт[ае]х?|на официальн\w* сайт\w*|в сети|онлайн)\b',query,re.I)
+    if university.is_main_address(query):
+        address = university_address(online)
+        if address:
+            if explicit and online and address['origin'] == 'knowledge_base':
+                address['web_miss'] = True
+            return address
     table = table_source(query)
-    if table:
+    if table and (table['origin'] == 'official_site' or not (explicit and online)):
         return table
     kbr=kb.search_documents(query,limit=int(cfg.get('kb_top_k',5)),only_relevant=True)
     sources=[{'kind':'knowledge_base','title':r.get('title') or r.get('filename',''),'locator':r.get('locator',''),
-              'url':r.get('source',''),'date':r.get('retrieved_at',''),'status':r.get('status',''),
+              'tls_warning':r.get('tls_warning',''),'url':r.get('source',''),'date':r.get('retrieved_at',''),'status':r.get('status',''),
               'score':r['score'],'text':r['text']} for r in kbr['results'] if r.get('relevant')]
-    if sources:return {'origin':'knowledge_base','sources':sources,'errors':errors}
-    if cfg.get('web_fallback',True) and not kb.config().get('offline',False):
+    if table:
+        sources = table['sources']
+    if sources and not (explicit and online):
+        return {'origin':'knowledge_base','sources':sources,'errors':errors}
+    if online:
         try:
-            passages,errors=official_passages(query,cfg)
+            search_terms = query
+            if explicit:
+                search_terms = re.sub(r'\b(?:проверь|поищи|найди|посмотри|мгту)\b', '', explicit.re.sub('',query),flags=re.I).strip(' ,:?!') or query
+            passages,errors=official_passages(search_terms,cfg)
         except Exception as error:
             passages,errors=[],[str(error)]
         if passages:
             return {'origin':'official_site','errors':errors,'sources':[{'kind':'official_site','title':p['title'],'locator':'','url':p['url'],
-                    'date':p['fetched_at'],'status':'','score':p['score'],'text':p['text']} for p in passages]}
+                    'tls_warning':p.get('tls_warning',''),'date':p['fetched_at'],'status':'','score':p['score'],'text':p['text']} for p in passages]}
+    if sources:
+        return {'origin':'knowledge_base','sources':sources,'errors':errors,'web_miss':True}
     return {'origin':'none','sources':[],'errors':errors}
 
 
@@ -244,10 +298,14 @@ def sources_footer(result,answer):
     cited={int(n) for n in re.findall(r'\[(\d{1,2})\]',answer or '')}
     staff = result['origin'] == 'staff_directory'
     items=[(i,s) for i,s in enumerate(result['sources'],1) if staff or i in cited]
+    if not cited and not staff:
+        items = [(i,s) for i,s in enumerate(result['sources'],1) if s.get('tls_warning')]
     if not items:return ''
     lines=['','','**Источники:**']
     for i,s in items:
         label=s['title']+(' — '+s['locator'] if s.get('locator') and s['locator'] not in s['title'] else '')
+        if s.get('tls_warning'):
+            label += ' · ⚠ ' + s['tls_warning']
         if staff:
             lines.append(f'[{i}] [{label}]({s["url"]})')
         else:
@@ -289,10 +347,16 @@ def ground(body, attached=False):
         result['sources'] = matching
     if not result['sources']:
         refusal=cfg.get('refusal_text','Сведений в базе знаний МГТУ не найдено.')
+        if result.get('errors'):
+            refusal = 'Не удалось проверить сайты МГТУ. В локальной базе подходящих сведений нет. Попробуйте позже.'
+        elif kb.config().get('offline'):
+            refusal = 'В локальной базе подходящих сведений не нашлось. Для поиска на сайтах запустите online.cmd.'
         if cfg.get('refuse_without_llm',True):return {'refuse':True,'result':result,'refusal_text':refusal}
         messages[-1]['content']=str(messages[-1].get('content',''))+'\n\n<grounding_context origin="none">Ни в базе знаний, ни на официальных сайтах МГТУ подходящих сведений не найдено. Не отвечай по существу из собственных знаний; сообщи пользователю: '+refusal+'</grounding_context>'
         return {'refuse':False,'result':result}
-    if university.is_bell(query):
+    if university.is_main_address(query):
+        latest = query + '\nУкажи адрес университета одним предложением, включая индекс. Раскрой сокращения адреса.'
+    elif university.is_bell(query):
         latest = query + '\nВопрос о времени по часам в таблице звонков ВО. Ответь кратко по нужной строке.'
     elif university.local_correction(university.normalize(latest)):
         latest = query

@@ -10,7 +10,7 @@ letting the model improvise.
 import copy,json,re,time,urllib.request,urllib.error
 from datetime import datetime,timezone
 from . import knowledge as kb
-from . import grounding, university
+from . import grounding, university, web
 from .__main__ import TOOLS
 
 CAMEL={''.join([p if i==0 else p.title() for i,p in enumerate(t['name'].split('_'))]):t['name'] for t in TOOLS}
@@ -90,6 +90,7 @@ def refuse(handler,model,text,stream):
         value=frame(model,text,True);handler.reply(200,value)
 
 def relay(handler,path,raw=None):
+    tool_warning = ''
     cfg=kb.config();aliases={};stream=False;headers_sent=False;grounded=None;answer=[];tool_calls=False
     if path=='/api/chat':
         body,aliases,attached=prepare(json.loads(raw));stream=bool(body.get('stream',True))
@@ -97,6 +98,15 @@ def relay(handler,path,raw=None):
         if grounded and grounded['refuse']:
             print('chat grounding replied_without_llm',flush=True)
             return refuse(handler,body['model'],grounded['refusal_text'],stream)
+        if not grounded:
+            for msg in reversed(body.get('messages', [])):
+                if msg.get('role') == 'user':
+                    break
+                if msg.get('role') == 'tool':
+                    text = grounding._text(msg)
+                    for host in sorted(web.EXPIRED_HOSTS):
+                        if 'tls_warning' in text and 'Срок сертификата истёк: ' + host in text and host not in tool_warning:
+                            tool_warning += '\n\n⚠ Срок сертификата истёк: ' + host
         raw=json.dumps(body,ensure_ascii=False).encode('utf-8')
         print('chat model='+body['model']+' structured_attachments='+str(len(attached))+' tools='+str(len(body.get('tools',[])))+' grounding='+(grounded['result']['origin'] if grounded else 'skipped'),flush=True)
     base=cfg['ollama_url'].rstrip('/')
@@ -129,7 +139,7 @@ def relay(handler,path,raw=None):
                         continue
                     if value.get('done') and not tool_calls:
                         content,footer=checked_text(''.join(answer),grounded)
-                        for part in (content,footer):
+                        for part in (content,footer + tool_warning):
                             if part:
                                 handler.wfile.write(json.dumps(frame(value.get('model',''),part,False),ensure_ascii=False).encode('utf-8')+b'\n')
                     handler.wfile.write(json.dumps(value,ensure_ascii=False).encode('utf-8')+b'\n');handler.wfile.flush()
@@ -137,7 +147,7 @@ def relay(handler,path,raw=None):
                 value=restore(json.load(response),aliases);message=value.get('message',{})
                 if path=='/api/chat' and not message.get('tool_calls'):
                     content,footer=checked_text(message.get('content') or '',grounded)
-                    message['content']=content+footer
+                    message['content']=content+footer+tool_warning
                 handler.reply(200,value)
     except urllib.error.HTTPError as e:
         handler.reply(e.code,{'error':'Ollama не выполнила запрос. Проверьте наличие выбранной модели и doctor.'})
@@ -173,6 +183,8 @@ def checked_text(content, grounded):
         return 'Не могу подтвердить указанную сумму или контакт по найденным материалам МГТУ.', ''
     if not citations and len(result['sources']) == 1 and content.strip():
         content = content.rstrip() + ' [1]'
+    if result.get('web_miss'):
+        content = 'Подтверждения на сайте получить не удалось. Ответ по локальной базе.\n\n' + content
     return content, grounding.sources_footer(result, content)
 
 

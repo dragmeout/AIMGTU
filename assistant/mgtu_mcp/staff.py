@@ -6,16 +6,16 @@ from urllib.parse import urlencode, urljoin, urlsplit
 from bs4 import BeautifulSoup
 
 from .people import WORD, identify_person, normalized
-from .web import WebError, fetch
+from .web import WebError, fetch, main_site_url
 
 
-DIRECTORY = 'https://www.magtu.ru/staff/personalnye-stranitsy-prepodavatelej.html'
+DIRECTORY = 'https://magtu.ru/staff/personalnye-stranitsy-prepodavatelej.html'
 PROFILE_PATH = re.compile(r'/staff/personalnye-stranitsy-prepodavatelej/item/[a-zA-Z0-9_-]+\.html')
 
 
 def is_profile(url):
     parts = urlsplit(url)
-    return (parts.scheme == 'https' and parts.netloc == 'www.magtu.ru'
+    return (parts.scheme == 'https' and parts.netloc == 'magtu.ru'
             and not parts.query and not parts.fragment and PROFILE_PATH.fullmatch(parts.path) is not None)
 
 
@@ -33,12 +33,12 @@ def find_teacher(name):
         'task': 'filter', 'type': 'personal-pages', 'app_id': '12', 'Itemid': '4593',
     }
     search = fetch(DIRECTORY + '?' + urlencode(params))
-    if urlsplit(search['url']).netloc != 'www.magtu.ru':
+    if urlsplit(search['url']).netloc != 'magtu.ru':
         raise WebError('Сайт перенаправил поиск за пределы каталога преподавателей.')
     soup = BeautifulSoup(search['body'], 'html.parser')
     matches = {}
     for link in soup.select('a[href*="/personalnye-stranitsy-prepodavatelej/item/"]'):
-        url = urljoin(DIRECTORY, link['href']).split('?', 1)[0].split('#', 1)[0]
+        url = main_site_url(urljoin(DIRECTORY, link['href'])).split('?', 1)[0].split('#', 1)[0]
         title = link.get_text(' ', strip=True)
         words = WORD.findall(normalized(title))
         if not is_profile(url) or len(words) < 2 or words[0] != surname:
