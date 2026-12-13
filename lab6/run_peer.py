@@ -1,9 +1,11 @@
-"""Evaluate the external CLI's retrieval and prompt with a local Ollama generator."""
+"""Evaluate the external CLI's retrieval and prompt with Ollama or GigaChat."""
 import argparse
 import hashlib
+import getpass
 import importlib.metadata
 import json
 import os
+import ssl
 from pathlib import Path
 import subprocess
 import sys
@@ -11,7 +13,9 @@ import time
 from datetime import datetime
 from types import SimpleNamespace
 import urllib.request
+import urllib.error
 from urllib.parse import unquote, urlsplit
+from uuid import uuid4
 from unittest.mock import patch
 from collections import Counter
 from statistics import median
@@ -48,6 +52,69 @@ class LocalChat:
         return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=self.raw['message']['content']))])
 
 
+class GigaChat:
+    """Official OAuth and chat endpoints. Keep credentials in memory."""
+
+    def __init__(self, credential, ca_file=None):
+        self.credential = credential
+        self.model = 'GigaChat-2'
+        self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.complete))
+        self.raw = {}
+        self.prompt = ''
+        self.token = ''
+        self.token_deadline = 0.0
+        self.usage = Counter()
+        self.tls = ssl.create_default_context()
+        if ca_file:
+            self.tls.load_verify_locations(cafile=ca_file)
+
+    def request(self, url, data=None, headers=None):
+        class NoRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *args, **kwargs):
+                return None
+
+        request = urllib.request.Request(url, data=data, headers={'Accept':'application/json', **(headers or {})})
+        opener = urllib.request.build_opener(
+            NoRedirect(),urllib.request.ProxyHandler({}),urllib.request.HTTPSHandler(context=self.tls))
+        with opener.open(request,timeout=40) as response:
+            return json.load(response)
+
+    def authorize(self):
+        if time.monotonic() >= self.token_deadline:
+            result = self.request('https://ngw.devices.sberbank.ru:9443/api/v2/oauth', b'scope=GIGACHAT_API_PERS', {
+                'Content-Type':'application/x-www-form-urlencoded',
+                'RqUID':str(uuid4()),'Authorization':'Basic '+self.credential,
+            })
+            self.token=result['access_token']
+            self.token_deadline=time.monotonic()+1680
+        return {'Authorization':'Bearer '+self.token}
+
+    def models(self):
+        result = self.request('https://api.giga.chat/v1/models',headers=self.authorize())
+        return [model['id'] for model in result['data']]
+
+    def complete(self, *, model, messages, temperature):
+        self.prompt = messages[0]['content']
+        body = json.dumps({'model':model,'messages':messages,'temperature':temperature,
+                           'stream':False},ensure_ascii=False).encode()
+        for attempt in range(5):
+            try:
+                result = self.request('https://api.giga.chat/v1/chat/completions',body,{
+                    **self.authorize(),'Content-Type':'application/json',
+                })
+                break
+            except urllib.error.HTTPError as error:
+                if error.code not in (429, 503) or attempt == 4:
+                    raise
+                time.sleep(2**(attempt+1))
+        choice = result['choices'][0]
+        usage = {k:v for k,v in result.get('usage',{}).items() if isinstance(v,int)}
+        self.usage.update(usage)
+        self.raw = {'eval_count':usage.get('completion_tokens',0),'done_reason':choice.get('finish_reason'),
+                    'provider_model':result.get('model',model),'usage':usage}
+        return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=choice['message']['content']))])
+
+
 def record_step(pipeline, adapter, question, source_store):
     start = time.perf_counter()
     adapter.raw = {}
@@ -67,7 +134,8 @@ def record_step(pipeline, adapter, question, source_store):
                 for n,s in enumerate(labels,1))
         return {'question':question,'answer':answer,'cli_answer':visible,'chunk_ids':chunk_ids,
                 'seconds':round(time.perf_counter()-start,3),'tokens':adapter.raw.get('eval_count',0),
-                'done_reason':adapter.raw.get('done_reason')}
+                'done_reason':adapter.raw.get('done_reason'),
+                **{key:adapter.raw[key] for key in ('provider_model','usage') if key in adapter.raw}}
     except Exception as exc:
         return {'question':question,'error':f'{type(exc).__name__}: {exc}','answer':'','cli_answer':'','chunk_ids':[],
                 'seconds':round(time.perf_counter()-start,3),'tokens':0}
@@ -157,6 +225,10 @@ def main():
     parser.add_argument('--suite',choices=('nosov','lab5'),default='nosov')
     parser.add_argument('--ollama',default='http://127.0.0.1:11441')
     parser.add_argument('--model',default='qwen3.5:9b')
+    parser.add_argument('--gigachat',action='store_true',help='Use native GigaChat-2 via official OAuth')
+    parser.add_argument('--ca-file',type=Path,help='Trusted CA bundle for the GigaChat API')
+    parser.add_argument('--ids',nargs='+',help='Run only the listed case IDs')
+    parser.add_argument('--resume',action='store_true',help='Keep successful rows in the selected output file')
     args=parser.parse_args()
     base=urlsplit(args.ollama)
     if base.scheme!='http' or base.hostname!='127.0.0.1' or base.username or base.path or base.query or base.fragment:
@@ -164,6 +236,7 @@ def main():
     peer=args.peer.resolve()
     out=args.out.resolve()
     embedding_dir=args.embedding_dir.resolve() if args.embedding_dir else None
+    ca_file=args.ca_file.resolve() if args.ca_file else None
     sys.path[:0]=[str(peer),str(args.deps.resolve())]
     os.chdir(peer)
     # Prevent writes to the tracked bytecode included in the other repository.
@@ -175,8 +248,17 @@ def main():
     from src.rag import pipeline as project
     from src.generation.llm import LLMGenerator
 
-    adapter=LocalChat(args.ollama,args.model)
-    model_info=next(m for m in adapter.request('/api/tags')['models'] if m['name']==args.model)
+    if args.gigachat:
+        key=os.getenv('GIGACHAT_API_KEY') or getpass.getpass('Authorization key: ')
+        adapter=GigaChat(key.strip(),ca_file)
+        if adapter.model not in adapter.models():
+            raise RuntimeError('Модель GigaChat-2 недоступна для этого аккаунта.')
+        model_info={}
+        settings={'temperature':0.1}
+    else:
+        adapter=LocalChat(args.ollama,args.model)
+        model_info=next(m for m in adapter.request('/api/tags')['models'] if m['name']==args.model)
+        settings={'num_ctx':8192,'num_predict':640,'temperature':0.1,'seed':20261213,'think':False}
     with (peer/'chroma_db/chroma.sqlite3').open('rb') as index:
         index_digest=hashlib.file_digest(index,'sha256').hexdigest()
     embedder=project.Embedder
@@ -187,22 +269,46 @@ def main():
     pipeline.llm.client=adapter
     cases_path=CASES if args.suite=='nosov' else ROOT/'lab5/benchmark.json'
     cases=json.loads(cases_path.read_text(encoding='utf-8'))
+    if args.ids:
+        if set(args.ids) - {c['id'] for c in cases}:
+            parser.error('Неизвестный идентификатор сценария.')
+        cases=[c for c in cases if c['id'] in args.ids]
     rows=[]
     source_store={}
     report={'started':datetime.now().astimezone().isoformat(timespec='seconds'),
             'peer_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
-            'native_generator':'GigaChat-2 (requires credentials, untested)',
-            'generator':args.model, 'generator_digest':model_info['digest'],
+            'native_generator':'GigaChat-2',
+            'generator':adapter.model, 'generator_digest':model_info.get('digest'),
             'embedding':'intfloat/multilingual-e5-small',
             'embedding_checkpoint':embedding_dir.name if embedding_dir else None,
             'top_k':4,'chunks':pipeline.vector_store.collection.count(),'index_sha256':index_digest,
             'dependencies':{name:importlib.metadata.version(name) for name in ('chromadb','torch','sentence-transformers','transformers')},
             'suite':args.suite,'cases_sha256':hashlib.sha256(cases_path.read_text(encoding='utf-8').encode()).hexdigest(),
-            'settings':{'num_ctx':8192,'num_predict':640,'temperature':0.1,'seed':20261213,'think':False},
+            'settings':settings,
             'sources':source_store,'rows':rows}
     if not report['chunks']:
         raise RuntimeError('Empty vector collection. Check the original ChromaDB copy.')
+    saved_rows = {}
+    if args.resume and out.exists():
+        old = json.loads(out.read_text(encoding='utf-8'))
+        for field in ('peer_commit','generator','generator_digest','embedding_checkpoint',
+                      'top_k','chunks','suite','cases_sha256','settings'):
+            if old[field] != report[field]:
+                raise ValueError(f'Cannot resume with different {field}.')
+        report['started'] = old['started']
+        report['index_sha256'] = old['index_sha256']
+        report['system_prompt'] = old.get('system_prompt','')
+        source_store.update(old['sources'])
+        saved_rows = {row['id']:row for row in old['rows']
+                      if not any(step.get('error') for step in row['steps'])}
+        report['reused_successful_scenarios'] = len(saved_rows.keys() & {c['id'] for c in cases})
+        if args.gigachat:
+            adapter.usage.update(old.get('usage', {}))
+            report['usage'] = dict(adapter.usage)
     for case in cases:
+        if case['id'] in saved_rows:
+            rows.append(saved_rows[case['id']])
+            continue
         row={'id':case['id'],'group':case.get('group') or case['category'],'steps':[]}
         if args.suite=='nosov':
             if case.get('history'):
@@ -224,9 +330,15 @@ def main():
             row['steps'].append(record_step(pipeline,adapter,query,source_store))
         rows.append(row)
         report['system_prompt']=adapter.prompt
+        if args.gigachat:
+            report['usage']=dict(adapter.usage)
         print(row['id'],row.get('pass',not row['steps'][0].get('error')),
               [step.get('errors') or step.get('error') for step in row['steps']],flush=True)
-        save(out,report)
+        if args.resume:
+            current = {**saved_rows, **{r['id']:r for r in rows}}
+            save(out,{**report,'rows':[current[c['id']] for c in cases if c['id'] in current]})
+        else:
+            save(out,report)
     report['finished']=datetime.now().astimezone().isoformat(timespec='seconds')
     if args.suite=='nosov':
         report['summary']=summarize(rows)
