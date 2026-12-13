@@ -42,7 +42,7 @@
 | 3 | Разработка и исследование RAG | [Три эксперимента на индексе v3](lab3/docs/v3_rag.md) |
 | 4 | Инструменты и агентная часть | [Сравнение и границы инструментов](lab4/docs/v3_tools.md) |
 | 5 | Свой benchmark | [100 исходных вопросов и регрессия v3](lab5/docs/benchmark.md) |
-| 6 | Тестирование качества | [Результаты v3](lab6/docs/v3_testing.md), [внешняя проверка](lab6/docs/peer_testing.md) |
+| 6 | Тестирование качества | [Результаты v3.1.1](lab6/results/nosov_v311.json), [проверка ассистента iamreri](lab6/docs/peer_testing.md) |
 | 7 | Экономическая оценка | [Сценарий внедрения v3](lab7/docs/v3_economics.md), [расчётная модель](lab7/economics_v3.xlsx) |
 
 [Роли пяти участников](CONTRIBUTORS.md) · [Журнал использования ИИ](AI_USAGE.md) · [Лицензии](THIRD_PARTY.md)
