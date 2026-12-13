@@ -15,6 +15,7 @@ and the model is instructed to answer only from them.
 import json,re,concurrent.futures
 from . import knowledge as kb
 from . import web
+from . import university
 from .people import NOT_NAME, SURNAME, WORD, identify_person, normalized
 from .staff import find_teacher
 
@@ -46,24 +47,29 @@ def _text(message):
     return str(content or '')
 
 
-def question_from(messages):
-    """Return (query, latest_text) for the current turn, or (None, None).
+def resolve_turn(messages):
+    """Return the query, current user text and an optional direct policy reply.
 
     Grounding runs only when the last message is the user's (a new turn), not on
     tool-result continuations of Cherry's tool loop.
     """
-    if not messages or messages[-1].get('role')!='user':return None,None
+    if not messages or messages[-1].get('role')!='user':return None,None,None
     latest=_text(messages[-1]).strip()
-    if not latest:return None,None
-    query=latest
-    if len(re.findall(r'\w+',latest))<6:
-        # Short follow-up («а завтра?», «а его телефон?»): add the previous user turn.
-        previous=next((_text(m) for m in reversed(messages[:-1]) if m.get('role')=='user' and _text(m).strip()),'')
-        if previous:query=previous.strip()[-400:]+'\n'+latest
-    return ' '.join(query.split())[:1500],latest
+    if not latest:return None,None,None
+    query, reply = university.resolve(latest, previous_questions(messages))
+    return query, latest, reply
+
+
+def question_from(messages):
+    return resolve_turn(messages)[:2]
+
+
+def previous_questions(messages):
+    return [_text(m) for m in reversed(messages[:-1]) if m.get('role') == 'user'][:5]
 
 
 def needs_grounding(latest):
+    if university.is_bell(latest):return True
     if SMALLTALK.match(latest):return False
     if SCHEDULE.search(latest):return False  # live timetable goes through search_schedule
     if ATTACHMENT.search(latest):return False  # attachments are read with read_document
@@ -91,7 +97,7 @@ def staff_name(question):
 def staff_lookup(messages, latest):
     name = staff_name(latest)
     if name is None and CONTACT_FOLLOWUP.fullmatch(latest):
-        previous = next((_text(m) for m in reversed(messages[:-1]) if m.get('role') == 'user'), '')
+        previous = university.anchor(previous_questions(messages))
         name = staff_name(previous)
     if name is None:
         return None
@@ -153,9 +159,53 @@ def official_passages(query,cfg):
     return [c for _,c in scored[:int(cfg.get('web_top_passages',4))]],found.get('errors',[])
 
 
+def table_source(query):
+    """Prefer a labelled row over a semantically related title or a different official."""
+    text = university.normalize(query)
+    if university.is_bell(text):
+        source = 'https://www.magtu.ru/student/bakalavriat-spetsialitet-magistratura/raspisanie-zvonkov.html'
+        row_pattern = r'Номер пары:'
+    elif university.RECTOR.search(text) or staff_name(query):
+        source = 'https://www.magtu.ru/sveden/managers.html'
+        row_pattern = r'(?:^|Строка \d+: )Ректор\b[^|\n]*\|\s*([А-ЯЁ][а-яё-]+)\s+[А-ЯЁ][а-яё-]+\s+[А-ЯЁ][а-яё-]+'
+        if university.RECTOR.search(text) and policy().get('web_fallback',True) and not kb.config().get('offline'):
+            try:
+                page = web.fetch_page(source)
+                for line in page['text'].splitlines():
+                    if page['url'] == source and re.search(row_pattern, line):
+                        return {'origin':'official_site','sources':[{
+                            'kind':'official_site', 'title':'Руководство МГТУ', 'url':source,
+                            'date':page['fetched_at'], 'text':line, 'locator':'Ректор',
+                        }], 'errors':[]}
+            except web.WebError:
+                pass  # The dated snapshot remains available offline.
+    else:
+        return None
+    kb.synchronize_if_changed()
+    with kb.connect() as db:
+        rows = db.execute("SELECT content,metadata FROM chunks WHERE json_extract(metadata,'$.source')=?", (source,))
+        for content, metadata in rows:
+            match = re.search(row_pattern, content, re.M)
+            if not match:
+                continue
+            meta = json.loads(metadata)
+            if match.groups() and not university.RECTOR.search(text) and normalized(staff_name(query)) != normalized(match[1]):
+                continue
+            if university.is_bell(text):
+                content = university.bell_rows(text, content)
+            return {'origin':'knowledge_base', 'sources':[{
+                'kind':'knowledge_base', 'url':source, 'title':meta['title'], 'locator':meta.get('locator',''),
+                'date':meta.get('retrieved_at',''), 'status':'dated_reference', 'text':content,
+            }], 'errors':[]}
+    return None
+
+
 def retrieve(query):
     """Return {'origin': 'knowledge_base'|'official_site'|'none', 'sources': [...]}"""
     cfg=policy();errors=[]
+    table = table_source(query)
+    if table:
+        return table
     kbr=kb.search_documents(query,limit=int(cfg.get('kb_top_k',5)),only_relevant=True)
     sources=[{'kind':'knowledge_base','title':r.get('title') or r.get('filename',''),'locator':r.get('locator',''),
               'url':r.get('source',''),'date':r.get('retrieved_at',''),'status':r.get('status',''),
@@ -175,7 +225,7 @@ def retrieve(query):
 def context_block(result):
     lines=['<grounding_context origin="'+result['origin']+'">']
     if result['origin']=='official_site':
-        lines.append('В базе знаний подходящих фрагментов нет; ниже — выдержки с официальных сайтов МГТУ, прочитанные сейчас.')
+        lines.append('Ниже — выдержки с официальных сайтов МГТУ, прочитанные сейчас.')
     if result['origin']=='staff_directory':
         lines.append('Ниже — сведения из актуального официального профиля преподавателя. Название кафедры передавай как в профиле. Укажи только запрошенные рабочие контакты, опубликованные на странице.')
     for i,s in enumerate(result['sources'],1):
@@ -193,7 +243,7 @@ def context_block(result):
 def sources_footer(result,answer):
     cited={int(n) for n in re.findall(r'\[(\d{1,2})\]',answer or '')}
     staff = result['origin'] == 'staff_directory'
-    items=[(i,s) for i,s in enumerate(result['sources'],1) if staff or not cited or i in cited]
+    items=[(i,s) for i,s in enumerate(result['sources'],1) if staff or i in cited]
     if not items:return ''
     lines=['','','**Источники:**']
     for i,s in items:
@@ -205,31 +255,54 @@ def sources_footer(result,answer):
     return '\n'.join(lines)
 
 
-def ground(body):
+def ground(body, attached=False):
     """Mutate an Ollama /api/chat body in place. Returns grounding info or None.
 
     info['refuse'] is True when nothing was found anywhere and the policy says the
     model must not be called.
     """
     cfg=policy()
-    if not cfg.get('strict_grounding',True):return None
     messages=body.get('messages',[])
+    query,latest,reply=resolve_turn(messages)
+    if reply and not attached and not ATTACHMENT.search(latest):
+        return {'refuse':True, 'refusal_text':reply}
+    # Enforce the university also for file reads, timetable tools, greetings and
+    # tool continuations, including clients with a stale or absent Cherry prompt.
+    rule = GROUNDING_RULE + '\n' + university.RULE
     system=next((m for m in messages if m.get('role')=='system'),None)
     if system is not None:
-        if GROUNDING_RULE not in str(system.get('content','')):system['content']=GROUNDING_RULE+'\n\n'+str(system.get('content',''))
-    else:messages.insert(0,{'role':'system','content':GROUNDING_RULE})
+        system['content']=rule+'\n\n'+_text(system)
+    else:messages.insert(0,{'role':'system','content':rule})
     body.setdefault('options',{})['temperature']=float(cfg.get('chat_temperature',0.1))
-    query,latest=question_from(messages)
-    if not query or not needs_grounding(latest):return None
-    profile = staff_lookup(messages, latest) if cfg.get('web_fallback', True) and not kb.config().get('offline', False) else None
+    if attached or not cfg.get('strict_grounding',True) or not query or not needs_grounding(latest):return None
+    staff_allowed = cfg.get('web_fallback', True) and not kb.config().get('offline', False)
+    profile = staff_lookup(messages, latest) if staff_allowed and not university.RECTOR.search(query) else None
     if profile and profile['status'] == 'ambiguous':
         names = '\n'.join(f'- [{match["name"]}]({match["url"]})' for match in profile['matches'])
         return {'refuse': True, 'refusal_text': 'В каталоге МГТУ несколько совпадений. Уточните имя, отчество или кафедру.\n\n' + names}
     result = profile_evidence(profile) if profile and profile['status'] == 'found' else retrieve(query)
+    years = set(re.findall(r'\b(?:20\d\d|21\d\d)\b',query))
+    if years and re.search(r'стипенд|стоимост|оплат|цен[ауые]',query,re.I):
+        matching = [s for s in result['sources'] if any(y in s['text'] for y in years)]
+        if not matching:
+            return {'refuse':True,'refusal_text':'Не могу подтвердить сумму за указанный год. Пришлите приказ МГТУ или уточните учебный год.'}
+        result['sources'] = matching
     if not result['sources']:
         refusal=cfg.get('refusal_text','Сведений в базе знаний МГТУ не найдено.')
         if cfg.get('refuse_without_llm',True):return {'refuse':True,'result':result,'refusal_text':refusal}
         messages[-1]['content']=str(messages[-1].get('content',''))+'\n\n<grounding_context origin="none">Ни в базе знаний, ни на официальных сайтах МГТУ подходящих сведений не найдено. Не отвечай по существу из собственных знаний; сообщи пользователю: '+refusal+'</grounding_context>'
         return {'refuse':False,'result':result}
-    messages[-1]['content']=str(messages[-1].get('content',''))+'\n\n'+context_block(result)
+    if university.is_bell(query):
+        latest = query + '\nВопрос о времени по часам в таблице звонков ВО. Ответь кратко по нужной строке.'
+    elif university.local_correction(university.normalize(latest)):
+        latest = query
+    elif query != university.normalize(latest):
+        latest += '\nПредмет уточнения для поиска: ' + query
+    if result['origin'] == 'knowledge_base' and len(result['sources']) == 1:
+        source = result['sources'][0]
+        if source.get('date') and 'dated_reference' in str(source.get('status')):
+            latest += '\nНачни с факта из снимка, укажи дату снимка. Не заявляй о проверке текущей версии.'
+    messages[-1]['content']=latest+'\n\n'+context_block(result)
+    # Evidence is already present. Do not start a second, unconstrained tool loop.
+    body.pop('tools', None)
     return {'refuse':False,'result':result}

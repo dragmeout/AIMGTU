@@ -10,7 +10,7 @@ letting the model improvise.
 import copy,json,re,time,urllib.request,urllib.error
 from datetime import datetime,timezone
 from . import knowledge as kb
-from . import grounding
+from . import grounding, university
 from .__main__ import TOOLS
 
 CAMEL={''.join([p if i==0 else p.title() for i,p in enumerate(t['name'].split('_'))]):t['name'] for t in TOOLS}
@@ -93,11 +93,10 @@ def relay(handler,path,raw=None):
     cfg=kb.config();aliases={};stream=False;headers_sent=False;grounded=None;answer=[];tool_calls=False
     if path=='/api/chat':
         body,aliases,attached=prepare(json.loads(raw));stream=bool(body.get('stream',True))
-        if not attached:
-            grounded=grounding.ground(body)
-            if grounded and grounded['refuse']:
-                print('chat grounding replied_without_llm',flush=True)
-                return refuse(handler,body['model'],grounded['refusal_text'],stream)
+        grounded=grounding.ground(body, attached=bool(attached))
+        if grounded and grounded['refuse']:
+            print('chat grounding replied_without_llm',flush=True)
+            return refuse(handler,body['model'],grounded['refusal_text'],stream)
         raw=json.dumps(body,ensure_ascii=False).encode('utf-8')
         print('chat model='+body['model']+' structured_attachments='+str(len(attached))+' tools='+str(len(body.get('tools',[])))+' grounding='+(grounded['result']['origin'] if grounded else 'skipped'),flush=True)
     base=cfg['ollama_url'].rstrip('/')
@@ -108,20 +107,37 @@ def relay(handler,path,raw=None):
         with opener.open(request,timeout=120) as response:
             if stream:
                 handler.send_response(200);handler.send_header('Content-Type','application/x-ndjson');handler.send_header('Cache-Control','no-store');handler.send_header('Connection','close');handler.end_headers();handler.close_connection=True;headers_sent=True
-                started=time.monotonic()
+                started=last_ping=time.monotonic()
+                # Check the whole answer before releasing its text. A university
+                # name may span several tokens. Keep tool calls and final metrics.
                 for line in response:
                     if time.monotonic()-started>240:raise TimeoutError('Время генерации превышено.')
                     if not line.strip():continue
                     value=restore(json.loads(line),aliases);message=value.get('message',{})
-                    answer.append(message.get('content','') or '');tool_calls=tool_calls or bool(message.get('tool_calls'))
-                    if value.get('done') and grounded and grounded['result']['sources'] and not tool_calls:
-                        footer=grounding.sources_footer(grounded['result'],''.join(answer))
-                        if footer:handler.wfile.write(json.dumps(frame(value.get('model',''),footer,False),ensure_ascii=False).encode('utf-8')+b'\n')
+                    if value.get('error'):
+                        raise RuntimeError('Ollama прервала ответ.')
+                    answer.append(message.get('content','') or '')
+                    message['content']=''
+                    tool_calls=tool_calls or bool(message.get('tool_calls'))
+                    if not value.get('done') and not message.get('tool_calls'):
+                        if time.monotonic() - last_ping >= 1:
+                            # Detect a cancelled Cherry request even while validating.
+                            ping = frame(value.get('model',''), '', False)
+                            handler.wfile.write(json.dumps(ping).encode('utf-8')+b'\n')
+                            handler.wfile.flush()
+                            last_ping=time.monotonic()
+                        continue
+                    if value.get('done') and not tool_calls:
+                        content,footer=checked_text(''.join(answer),grounded)
+                        for part in (content,footer):
+                            if part:
+                                handler.wfile.write(json.dumps(frame(value.get('model',''),part,False),ensure_ascii=False).encode('utf-8')+b'\n')
                     handler.wfile.write(json.dumps(value,ensure_ascii=False).encode('utf-8')+b'\n');handler.wfile.flush()
             else:
                 value=restore(json.load(response),aliases);message=value.get('message',{})
-                if grounded and grounded['result']['sources'] and not message.get('tool_calls'):
-                    message['content']=(message.get('content') or '')+grounding.sources_footer(grounded['result'],message.get('content') or '')
+                if path=='/api/chat' and not message.get('tool_calls'):
+                    content,footer=checked_text(message.get('content') or '',grounded)
+                    message['content']=content+footer
                 handler.reply(200,value)
     except urllib.error.HTTPError as e:
         handler.reply(e.code,{'error':'Ollama не выполнила запрос. Проверьте наличие выбранной модели и doctor.'})
@@ -132,3 +148,48 @@ def relay(handler,path,raw=None):
         if not headers_sent:raise
         try:handler.wfile.write(json.dumps({'error':'Локальная генерация прервана или превышено время ожидания. Выполните doctor.'},ensure_ascii=False).encode('utf-8')+b'\n');handler.wfile.flush()
         except (BrokenPipeError,ConnectionError):pass
+
+
+def checked_text(content, grounded):
+    if grounded:
+        # Cherry may include a previous footer in history. Build the current
+        # one exclusively from the references selected by this request.
+        content = re.split(r'\n\s*\*\*Источники:\*\*\s*\n', content, maxsplit=1, flags=re.I)[0].rstrip()
+    if university.invalid_answer(content):
+        return university.BOUNDARY, ''
+    if not grounded:
+        return content, ''
+    result = grounded['result']
+    citations = [int(n) for n in re.findall(r'\[(\d+)\]', content)]
+    if any(n < 1 or n > len(result['sources']) for n in citations):
+        return 'Не удалось подтвердить ссылку на источник МГТУ. Уточните вопрос.', ''
+    urls = {s.get('url','').rstrip('/') for s in result['sources']}
+    for link in re.findall(r'https?://[^\s)>\]]+', content):
+        if link.rstrip('.,/;') not in urls:
+            return 'Не удалось подтвердить ссылку по найденным материалам МГТУ. Уточните вопрос.', ''
+    evidence = [result['sources'][n-1] for n in set(citations)] if citations else result['sources']
+    snippets = ' '.join(s['text'] for s in evidence)
+    if unsupported_values(content, snippets):
+        return 'Не могу подтвердить указанную сумму или контакт по найденным материалам МГТУ.', ''
+    if not citations and len(result['sources']) == 1 and content.strip():
+        content = content.rstrip() + ' [1]'
+    return content, grounding.sources_footer(result, content)
+
+
+def unsupported_values(content, evidence):
+    """Check high-impact amounts, phone numbers and email against cited text."""
+    for email in re.findall(r'[\w.+-]+@[\w.-]+\.\w+', content):
+        if email.casefold() not in evidence.casefold():
+            return True
+    amounts = r'(?<!\d)(?:\d{1,3}(?:[ \u00a0\u202f]\d{3})+|\d+)(?:[,.]\d{1,2})?(?=\s*(?:₽|руб\w*))'
+    phones = r'(?<!\d)(?:(?:\+?7|8)?\s*\(?\d{4}\)?[ -]*)?\d{2}[-‑–]\d{2}[-‑–]\d{2}(?!\d)'
+    clean = re.sub(r'\*+','',content)
+    for pattern in (amounts, phones):
+        for value in re.findall(pattern, clean, re.I):
+            digits = re.sub(r'\D', '', value)
+            # The country code is optional on local profile pages.
+            if pattern == phones and len(digits) == 11:
+                digits = digits[1:]
+            if not re.search(r'(?<!\d)' + r'[\s.,()‑–-]*'.join(digits) + r'(?!\d)', evidence):
+                return True
+    return False

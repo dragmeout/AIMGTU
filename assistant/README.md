@@ -1,6 +1,8 @@
-# Исходники ассистента v3 maksim
+# v3.1 Ассистент МГТУ
 
-В этой папке Python-адаптер Ollama, RAG, поиск преподавателей, MCP, тесты, настройки и Windows-скрипты. Готовая [сборка v3](https://github.com/dragmeout/AIMGTU/releases/tag/v3-maksim) содержит программы, веса, 155 документов и SQLite-индекс. Она запускается через `start.cmd` после распаковки и настройки Cherry Studio.
+Локальный помощник студентов и преподавателей МГТУ имени Г. И. Носова в Магнитогорске. В полной сборке откройте `start.cmd` и пройдите первоначальную настройку Cherry Studio. Для остановки используйте `stop.cmd`.
+
+Для проверки ответов откройте `benchmark.cmd` после запуска. [Описание 56 сценариев](docs/TESTS.md) · [Вопросы](tests/nosov_cases.json)
 
 - [Первый запуск](START-HERE.txt)
 - [Модели и контрольные суммы](models.lock.json)
@@ -11,7 +13,7 @@
 Для разработки используйте Python из распакованного комплекта и запустите в этой папке:
 
 ```powershell
-$python = 'C:\путь\к\v3 maksim\runtime\python\python.exe'
+$python = 'C:\путь\к\v3.1 Ассистент МГТУ\runtime\python\python.exe'
 & $python -m unittest discover -s tests -v
 ```
 
